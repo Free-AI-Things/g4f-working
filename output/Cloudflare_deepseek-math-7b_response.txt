@@ -1,2 +1,1 @@
-mcp__pycalls__run
-command: python -c "print('Yes')"
+Yes
