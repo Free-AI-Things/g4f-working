@@ -46,795 +46,796 @@ Provider: Airforce
 ------------------------------
 URL: https://api.airforce
 Label: Api.Airforce
-Model Count: 787
+Model Count: 788
 Models:
- - mistral-code-fim-latest
- - image-1
- - ministral-3b-2512
- - open-mistral-nemo
- - mistral-code-latest
- - glm-5.3
- - voxtral-small-latest
- - ministral-14b-2512
- - mistral-tiny-latest
- - mistral-large-4
- - gemini-3.6-flash
- - open-mistral-nemo-2407
- - suno-v5.5
- - mistral-large-latest
- - gpt-oss-20b
- - qwen3.8-27b
  - image-1-edit
- - gemma3-270m:free
- - mistral-large-2512
- - ministral-8b-2512
- - voxtral-small-2507
- - llama-instant
- - image-1-watermark
- - kimi-k3
- - kimi-k2.7-code
- - glm-5.3-flash
- - mistral-tiny-2407
- - gpt-oss-120b
- - nano-banana-2
- - suno-v5
- - codestral-2508
- - gemini-3.5-flash-lite
- - ministral-8b-latest
- - nano-banana-pro
- - ministral-14b-latest
- - ministral-3b-latest
- - suno-v4.5
+ - glm-5.3
+ - mistral-large-4
  - codestral-latest
- - seed-1.6-flash
- - llama-3.2-1b-instruct
- - gemma-4-31b
- - gemini-3.1-pro
- - grok-imagine-image-2.0
- - glm-5-turbo
- - laguna-xs-2.1
- - mixtral-8x22b-instruct
- - eleven_turbo_v2_5/text-to-speech
- - SparkDesk-v3.1
- - qwen3-vl-32b
- - mistral-large
- - solar-pro4
- - gpt-5.6-sol-ultra
- - text-embedding-ada-002
- - nano-banana-pro-preview
- - gemini-flash-latest
- - gpt-5.5-medium-openai-compact
- - suno_music_open
- - gemini-flash
- - grok-imagine-video
- - gpt-4-all
- - qwen3-max-preview
- - qwen3.6-max-preview
- - qwen-image-edit
- - deepseek-v4.1-flash
- - qwen3.6-max
- - gemini-3.1-flash-image-preview-4k
- - deepseek-v4.1-flash-1017
- - deepseek-v3.2-exp
+ - nano-banana-pro
+ - gemma3-270m:free
+ - kimi-k3
+ - qwen3.8-27b
+ - gpt-oss-120b
+ - open-mistral-nemo
+ - nano-banana-2
+ - ministral-3b-latest
+ - mistral-large-2512
+ - mistral-tiny-2407
+ - suno-v5.5
+ - ministral-8b-latest
+ - mistral-code-fim-latest
+ - suno-v4.5
+ - gemini-3.6-flash
+ - mistral-tiny-latest
+ - glm-5.3-flash
+ - image-1-watermark
+ - image-1
+ - mistral-large-latest
+ - codestral-2508
+ - ministral-14b-latest
+ - mistral-code-latest
+ - gpt-oss-20b
+ - kimi-k2.7-code
+ - llama-instant
+ - open-mistral-nemo-2407
+ - gemini-3.5-flash-lite
+ - voxtral-small-2507
+ - voxtral-small-latest
+ - ministral-8b-2512
+ - ministral-3b-2512
+ - suno-v5
+ - ministral-14b-2512
+ - gpt-4o-audio-preview
+ - gpt-5-mini
  - hermes-4-405b
- - tts-1-hd-1106
- - ling-3.0-flash-vl
- - qwen2.5-7b-instruct-1m
- - qwen3.6-flash
- - gpt-5.6-terra-low-openai-compact
- - gpt-4-vision
- - gpt-5.6-luna-xhigh
- - chatgpt-4o-latest
- - gemma-3-4b-it
- - grok-4.2
- - speech-2.6-hd
- - ui-tars-1.5-7b
- - gpt-3.5-turbo-instruct-0914
- - gpt-image-2.5-sunburst-h
- - grok-imagine-image
- - qwen-image-2.0-pro
- - mj_reroll
- - qwen-coder-turbo-0919
- - gpt-image-2.5-sunburst
- - gemini-2.5-flash-preview-tts
- - MiniMax-M2.1-lightning
- - llama-3.3-70b
- - muse-spark-1.2
- - gpt-5.6-sol-low-openai-compact
- - qwen3-coder-480b-a35b-instruct
- - hermes-3-llama-3.1-70b
- - gpt-5.4-mini-openai-compact
- - qwen3.5-9b
- - command-r-plus-08-2024
- - glm-4.7-flash
- - mistral-nemo
- - qvq-max-latest
- - qwen-image-edit-plus-2025-10-30
- - grok-imagine-image-quality
- - qwen-vl-max
- - eleven_flash_v2/text-to-speech
- - wan2.6-r2v
- - qwen3-235b-a22b-thinking-2507
- - gpt-5.4
- - gemini-3-pro-image
- - kling-custom-elements
- - gpt-4.1-mini
- - command-a
- - happyhorse-1.0-i2v
- - perceptron-mk1.5
- - eleven_multilingual_ttv_v2/voice-design
- - hy-mt2-7b
- - flux.1-kontext-pro
- - Embedding-V1
- - gpt-4-0613
- - gpt-5.1-chat-latest
- - qwen3-235b-a22b
- - step-5-preview
- - gemini-3-pro-image-preview-2k
- - ERNIE-Lite-8K
- - claude-sonnet-4.5
- - text-embedding-v1
- - gemini-2.5-flash-preview-09
- - audio1.0
- - gpt-5.5
- - qwen3-vl-30b-a3b-instruct
- - eleven_multilingual_v1/text-to-speech
- - gpt-5.3-codex-xhigh
- - doubao-seedream-5-0-260128
- - gemini-3.1-flash-image-c
- - doubao-1.5-vision-lite-250315
- - grok-4.7
- - mj_zoom
- - mj_describe
- - granite-4.0-h-micro
- - moondream3-preview
- - kimi-k2-instruct
- - flux-1.1-pro
- - kling-image
- - qwq-plus
- - gemini-3.7-flash
- - deepseek-chat
- - deep-research-pro-preview-12-2025
- - qwen3-30b-a3b
- - unslopnemo-12b
- - qwen3-vl-235b-a22b-instruct
- - minimax-m2
- - qwen3.6-27b
- - gpt-5.6-luna-high-openai-compact
- - glm-4-plus
- - gpt-5.6-terra-ultra
- - qwen3.8-omni-flash
- - grok-4.5
- - l3.1-euryale-70b
- - computer-use-preview
- - qwen3-vl
- - mistral-small-24b-instruct-2501
- - qwen2.5-vl-72b-instruct
- - minimax-01
- - gpt-image-2-client
- - qwen-max
- - pixverse-image-template
- - eleven_v3/text-to-dialogue
- - gpt-5.1
- - gemini-3.5-flash
- - relace-search
- - phi-4
- - eleven_ttv_v3/voice-design
- - hy3
- - muse-wonder-1.0
- - mj_high_variation
- - suno_uploads
- - gpt-4o-audio
- - speech-2.6-turbo
- - pareto-26.9
- - glm-4.6
- - gpt-5.5-high-openai-compact
- - gemini-2.5-pro-thinking-512
- - nova-lite-v1
- - gpt-5.4-pro
- - gemini-3.1-flash-lite
- - command-r-08-2024
- - minimax-m3.1-flash
- - moonshot-v1-128k-vision
- - deepseek-r1-0528
- - kling-omni-video
- - gpt-realtime
- - qwen3-14b
- - yi-vision-v2
- - gemini-3.8-flash
- - qwen-image-max-2025-12-30
- - gemini-2.5-pro-preview-tts
- - deepseek-v3.2
- - gpt-5.4-mini-low-openai-compact
- - gemini-3-pro-image-c
- - doubao-seed-2-1-pro-260915
- - wan2.6-t2v
- - o4-mini-deep-research
- - qwen3-vl-235b-a22b
- - gpt-4-1106
- - gpt-4o-all
- - perceptron-mk1
- - ERNIE-4.0-8K
- - glm-4.5-air
- - mercury-3
- - llama-2-70b
- - qwen3.7-plus
- - viduq2
- - claude-sonnet-4.6
- - gpt-3.5
- - gemini-3.1-flash-tts-preview
- - qwen-math-plus
- - gpt-4.5-preview
- - grok-3
- - MiniMax-M2.5-lightning
  - kimi-k2-0711-preview
- - grok-3-reasoner
- - gpt-5.5-pro
- - schematron-v2-turbo
- - gpt-5.4-xhigh-openai-compact
- - muse-spark-1.3
- - doubao-seedream-4-5-251128
- - qwq-32b-preview
- - doubao-seededit-3-0-i2i-250628
- - qwen3.5-plus-2026-02-15
- - moonshot-v1-128k
- - gpt-4o-mini-realtime
- - pixverse-restyle
- - gpt-5.6-sol-openai-compact
- - doubao-seedream-5-0-pro-260628
- - doubao-seed-1-6-flash-250828
- - gpt-5.2-chat-latest
- - gpt-image-2.5-c
- - qwen-image-3.0-pro
- - command-r7b-12-2024
- - grok-4.20-multi-agent-0309
- - gpt-4o-search
- - gpt-4o-mini-tts
- - gpt-5.3-codex-spark
- - nemotron-3.5-lightning
- - gemini-embedding-2-preview
- - deepseek-v3-1-think-250821
- - gemini-3.1-flash-image
- - gpt-4o-mini-audio
- - doubao-seed-2-0-code-preview-260215
- - gpt-4o-audio-preview-2024-12-17
+ - hy-mt2-7b
+ - qwen-math-turbo-latest
+ - qwen3.8-max
+ - viduq3
+ - grok-code-fast-1
  - gemini-3-pro
- - qwen-flash
- - qwen3-coder-30b-a3b-instruct
- - happyhorse-1.0-t2v
- - gemini-2.5-pro
- - pixverse-mimic
- - doubao-1-5-thinking-pro-250415
- - chatgpt-image-latest
- - command-a-plus
- - nai-diffusion-4-curated-preview
- - qwen3-next-80b-a3b
- - dall-e-2
- - claude-3-5-sonnet-20240620
- - gpt-5.2
- - gpt-5.1-chat
+ - llama-4-scout
+ - gpt-5.6-sol-ultra
+ - glm-5.2
+ - mistral-medium-3.1
+ - qwen3.5-9b
+ - codex-auto-review
+ - gpt-5.4-mini-xhigh
+ - MiniMax-M2.1-lightning
+ - o1
+ - gpt-5.1-chat-latest
+ - pixverse-sound-effect
+ - gpt-4o-transcribe-diarize
+ - qwen3-coder
+ - gpt-5.2-pro
+ - schematron-v2-turbo
  - qwen3-vl-8b-instruct
- - gpt-5.6-sol
- - glm-5
- - gemma-4-31b-it
- - minimax-m3
- - gemini-3.1-pro-preview
- - gemma-2-27b-it
- - kimi-k2-turbo
- - veo_3_1-components
- - pixverse-multi-transition
- - kling-omni-image
- - gpt-5.6-luna
- - speech-02-turbo
- - gemma-3-1b-it
- - qwen-coder-turbo-latest
- - gpt-6.2-astra
- - SparkDesk-v2.1
- - gemini-flash-lite-latest
+ - happyhorse-1.0-i2v
+ - gemini-3.1-pro-preview-customtools
+ - gpt-5.6-terra-high-openai-compact
+ - qwen-mt-turbo
+ - deepseek-v4.1-flash
+ - nai-diffusion-4-curated-preview
+ - text-embedding-3-small
+ - gpt-5.6-luna-xhigh-openai-compact
+ - gemini-pro
+ - aion-3.0-mini
+ - gpt-realtime-1.5
+ - happyhorse-1.0-video-edit
+ - deepseek-v4.1-flash-1017
+ - gemini-3.8-flash
+ - o4
+ - eleven_multilingual_v1/text-to-speech
+ - mj_high_variation
+ - doubao-seed-2-1-pro-260628
  - gpt-4.1
- - step-3.7-flash
- - gpt-5.4-mini
- - qwen-max-2025-01-25
- - o4-mini
- - minimax-hailuo-02
- - minimax-hailuo-2.3
- - gpt-5.6-luna-medium-openai-compact
+ - command-a
+ - gpt-4-0613
+ - gpt-image-2.5-sunburst-client
+ - gemini-2.5-pro-preview-06-05
+ - gpt-5.5-xhigh-openai-compact
+ - gemini-3.1-flash-image
+ - gpt-4.5-preview
+ - qwen3.7-plus
+ - mimo-v2.6-pro-ultraspeed
+ - aion-2.0
+ - glm-5v-turbo
+ - mj_upscale
+ - qwen3.6-plus
+ - speech-2.6-turbo
+ - Doubao-1.5-vision-pro-32k
+ - dolphin-mistral-24b-venice-edition
+ - chatgpt-image-latest
+ - qwq-72b-preview
+ - qwen3.8-max-prime
+ - kimi-k2.7
+ - qwen3.5-397b-a17b
+ - aion-3.5-mini
+ - gpt-5.6-sol-max-openai-compact
+ - qwen3-max-preview
+ - text-embedding-3-large
+ - claude-fable-5.2
+ - doubao-seed-2-0-mini-260428
+ - qwen-image-plus
+ - ternary-bonsai-2-27b
+ - grok-3-fast
+ - llama-3.2-1b-instruct
+ - qwen3-vl-235b-a22b-instruct
+ - inkling
+ - gemini-flash
+ - speech-2.6-hd
+ - gpt-5.4-medium-openai-compact
+ - ERNIE-Lite-8K
+ - grok-4.5
+ - kimi-k2
+ - kimi-k2.5
+ - command-a-plus
+ - SparkDesk-v3.5
+ - viduq3-turbo
+ - qwen3-coder-30b-a3b
+ - claude-opus-4
+ - gpt-5.6-luna-low-openai-compact
+ - qwen3-coder-480b-a35b
+ - qwen3-coder-plus
+ - command-r-08-2024
+ - gpt-5.6-terra-xhigh-openai-compact
+ - qwen3.6-35b-a3b
+ - gpt-6.2-sol
+ - doubao-seedream-5-0-pro-260628
+ - gpt-5-search-api
+ - sensenova-6.7-flash-lite
+ - wan2.5-t2v
+ - deepseek-v3.2-speciale
+ - gpt-5.4-xhigh-openai-compact
+ - llama-3.3-70b-instruct
+ - palmyra-x5
+ - gpt-image-2-c
+ - llama-3-70b
+ - gpt-5.6-sol-ultra-openai-compact
+ - claude-sonnet-4.6
+ - glm-5
+ - netease-youdao/bce-reranker-base_v1
+ - tts-1-hd-1106
+ - nex-n2.5-pro
+ - gpt-4-1106-preview
+ - gpt-5.1-codex
+ - deepseek-reasoner
+ - qwen3.7-max-preview
+ - gpt-4.5-preview-2025-02-27
+ - pareto-26.9
+ - ui-tars-1.5-7b
+ - glm-4
+ - qwq-32b-preview
+ - qwen2.5-72b-instruct
+ - wan2.6-r2v
+ - qwen2.5-7b-instruct-1m
+ - mistral-large-4-0
+ - MiniMax-M2.5-lightning
+ - qvq-max
+ - gemini-3-pro-image-preview-4k
+ - qwen3-coder-480b-a35b-instruct
+ - muse-spark-1.1
+ - mj_imagine
+ - [次]gemini-3.8-flash
+ - kling-image
+ - muse-glimmer-30b
+ - qwen3.6-27b
+ - gpt-5.5-xhigh
+ - gpt-image-2.5-flare
+ - qwen3-vl-32b-instruct
+ - deepseek-chat-v3.1
+ - omni-fast
+ - gemini-2.5-flash-native-audio-preview-09-2025
+ - gemma-2-27b-it
+ - hy-mt2-30b-a3b
+ - qwen-plus-0919
+ - grok-4.20-multi-agent
+ - wan2.5-i2v
+ - BAAI/bge-reranker-v2-m3
+ - text-embedding-v1
+ - minimax-m1
+ - qwen3-vl
+ - gemini-2.5-flash-preview-04-17
+ - moonshot-v1-128k
+ - mj_variation
+ - davinci-002
+ - nano-banana-pro-preview
+ - gpt-3.5-turbo
+ - gemini-3.1-flash-image-preview
+ - gpt-5.4-pro
+ - gpt-5.6-luna-high-openai-compact
+ - claude-3-5-sonnet-20240620
+ - grok-3-deepsearch
+ - gemini-2.5-pro-thinking-512
  - qwen3-vl-8b
+ - nova-lite-v1
+ - gpt-5.4-high-openai-compact
+ - qwen3.5-122b-a10b
+ - gemma-4-31b-it
+ - gpt-5.4-openai-compact
+ - qwen3-vl-235b-a22b
+ - qwen3-vl-30b-a3b-instruct
+ - tts-1-hd
+ - gpt-5.3-codex-spark
+ - longcat-2.0
+ - gemini-3-pro-preview
+ - gpt-6-astra-openai-compact
+ - gpt-5.4-mini-high-openai-compact
+ - grok-4.20-0309
+ - gemini-omni-flash-preview
+ - gpt-5.3-codex-xhigh
+ - seed-1.6
+ - qwen3-30b-a3b-instruct-2507
+ - hermes-3-llama-3.1-70b
+ - mimo-v2.6-pro
+ - gemini-3-pro-image-preview-2k
+ - llama-3.3-70b
+ - seed-2.0-code
+ - gpt-4o-mini-realtime-preview
+ - gemini-2.5-pro-preview-tts
+ - viduq2-pro
+ - qwen-math-plus-latest
  - gemini-4-neon
- - solar-mini4
- - gpt-4-turbo
+ - ERNIE-Functions-8K
+ - grok-imagine-image-quality
+ - minimax-hailuo-02
+ - qwen-math-turbo-0919
+ - qwen3-next-80b-a3b-instruct
+ - mercury-3
+ - mixtral-8x22b-instruct
+ - qwen-math-plus-0919
+ - z-image-turbo
+ - glm-5.3-flashx
+ - qwen-image-max-2025-12-30
+ - mj_modal
+ - gpt-4-32k-0613
+ - glm-4.5
+ - minimax-hailuo-2.3
+ - glm-5.4
+ - gpt-4-0125
+ - gpt-5.3-chat-latest
+ - qwen3-32b
+ - qwen3.5-27b
+ - gpt-4o-mini-tts
+ - gemini-2.5-flash-preview-tts
+ - qwen3-vl-plus
+ - reka-edge
+ - happyhorse-1.0-r2v
+ - gpt-image-2.5-sunburst-c
+ - MiniMax-M2.7-highspeed
+ - gemini-2.5-flash
+ - gemini-2.5-flash-preview-09
+ - qwen-max
+ - MiniMax-Voice-Design
+ - glm-4-airx
+ - doubao-seedream-4-5-251128
+ - grok-4.1-fast
+ - moonshot-v1-32k-vision
+ - speech-02-hd
+ - doubao-seed-2-1-turbo-260628
+ - nemotron-3-nano-30b-a3b
+ - grok-4.20-0309-non-reasoning
+ - claude-haiku-5.5
+ - ember-1
+ - mj_pan
+ - skyfall-36b-v2
+ - gpt-5.5-pro
+ - speech-02-turbo
+ - qwen-image-2.0-pro
+ - relace-apply-3
+ - llama-2-13b
+ - qwen-image-edit-plus
+ - gpt-4-all
+ - o3-pro
+ - glm-4.5-air
+ - kling-advanced-custom-elements
+ - gpt-5.6-terra-openai-compact
+ - grok-4-20-reasoning
+ - kling-avatar-image2video
+ - seed-1.6-flash
+ - eleven_v3/text-to-dialogue
+ - doubao-1-5-thinking-pro-250415
+ - qwen-turbo-0919
+ - gemini-3-pro-image-c
+ - minimax-m2
+ - qwen-vl-max-2025-08-13
+ - gpt-5.5-high-openai-compact
+ - grok-4.6
+ - llama-3-8b
+ - kimi-k2-0711
+ - grok-3-deepersearch
+ - deepseek
+ - laguna-s-2.1
+ - gpt-5.6-terra-ultra-openai-compact
+ - qwen3.8-2.4t-a95b
+ - mistral-small-24b-instruct-2501
+ - eleven_turbo_v2_5/text-to-speech
+ - gemini-embedding-2-preview
+ - kling-advanced-lip-sync
+ - gemini-3.1-pro
+ - glm-4-plus
+ - o4-mini-deep-research
+ - deepseek-chat-v3-0324
+ - gemini-2.5-flash-lite-preview-09
+ - gemini-3.7-flash
+ - pixverse-image-template
+ - kling-motion-control
+ - gemini-flash-lite-latest
+ - pixverse-modify
+ - gpt-image-2-h
+ - gpt-4o-search
+ - SparkDesk-v3.1
+ - unslopnemo-12b
+ - qwen-coder-turbo
+ - granite-4.2-8b
+ - nova-pro-v1
+ - claude-opus-5
+ - deepseek-v4-flash-vision-exp
+ - Pro/BAAI/bge-reranker-v2-m3
+ - hermes-3-llama-3.1-405b
  - gemini-2.5-flash-native-audio-latest
  - morph-v3-large
- - deepseek-chat-v3-0324
- - hunyuan-a13b-instruct
- - gemma-3n-e2b-it
- - qwen3.8-max-prime
- - claude-haiku-4.5
- - gpt-5.6-sol-max-openai-compact
- - qwen3.8-max
- - wan2.5-i2v
- - glm-5v-turbo
- - deepseek-v4-flash
- - qwen3-coder-next
- - minimax-m1
- - qwen3-vl-plus
- - qwen3-30b-a3b-instruct-2507
- - grok-4.3
- - magnum-v4-72b
- - qwen3-30b-a3b-thinking-2507
- - qwen-mt-turbo
- - pixverse-sound-effect
- - hy3-preview
- - deepseek-v4-pro-0813
- - qwen3.7-max-preview
- - gpt-4o-mini-search
- - grok-4-20-reasoning
- - gpt-5-search-api
- - claude-sonnet-5.5
- - gpt-6.2-sol
- - whisper-1
- - qwen3.8-max-0902
- - gpt-4o-transcribe
- - wan2.7-image-pro
- - gpt-5-mini
- - qwen-coder-plus-1106
- - gpt-audio-1.5
- - relace-apply-3
- - glm-5.1
- - qwen3-embedding-8b
- - kling-effects
- - lfm-2.5-24b-a2b
- - qwen-image
- - qwen-max-latest
- - mj_low_variation
- - vidu2.0
- - gemini-3.1-pro-preview-customtools
- - glm-4.5v
- - gpt-4o
- - omni-fast-v2v
- - qwen3.5
- - nano-banana-flash
- - wan2.5-t2v
- - claude-sonnet-5
- - grok-4.1
- - longcat-2.0
- - doubao-embedding-large-text-240915
- - gpt-5.5-xhigh-openai-compact
- - llama-4-scout
- - reka-edge
- - gemma-3-12b-it
- - gpt-3.5-turbo-16k
- - gpt-5.5-xhigh
- - gpt-5.2-codex
- - glm-4-long
- - claude-opus-4.7
- - qwen3-30b-a3b-think
- - qwen3-32b
- - qwen3-vl-30b-a3b
- - sensenova-6.7-flash-lite
- - qwen3.5-plus
- - qwen-image-plus
- - seed-2.0-lite
- - mj_modal
- - kling-advanced-lip-sync
- - kimi-k2.7
- - gpt-5.4-medium-openai-compact
- - gemini-4-hydrogen
- - gpt-6-astra-openai-compact
- - gemini-1.5-flash
- - doubao-seed-1-6-vision-250815
- - kimi-k2.6
- - doubao-seedream-3-0-t2i-250415
- - moondream3.1-9b-a2b
- - gpt-3.5-turbo-1106
- - qwen-math-turbo-latest
- - speech-2.8-hd
- - mj_upscale
- - qwen-plus-2025-07-14
- - viduq1-classic
- - Doubao-vision-lite-32k
- - gemini-3-pro-image-preview
- - gpt-5-nano
- - llama-3-8b
- - ling-3.0-flash
- - deepseek
- - gpt-5.6-sol-high-openai-compact
- - gpt-5.6-luna-low-openai-compact
- - ember-1
- - kling-video
- - hy-mt2-30b-a3b
- - qwen2.5-72b-instruct
- - hermes-3-llama-3.1-405b
- - aion-3.5-mini
- - claude-opus-4
- - kling-multi-elements
- - qwen3.5-27b
- - gemini-2.0-flash-lite-001
- - qwen3.8-flash
- - gpt-4-1106-preview
- - qwen-math-plus-0919
- - tts-1
- - reka-flash-3
- - mistral-large-4-0
- - qwen3-coder-480b-a35b
- - gpt-4o-mini-transcribe
- - codex-auto-review
- - gemini-3.1-flash-image-preview-2k
- - gpt-5.6-terra-xhigh-openai-compact
- - kimi-k2-0711
- - gpt-4-turbo-preview
- - qwq-plus-2025-03-05
- - morph-v3-fast
- - gpt-realtime-mini
- - gpt-5.3-codex
- - gpt-5.6-terra-ultra-openai-compact
- - gemini-embedding-2
- - llama-guard-4-12b
- - ternary-bonsai-2-27b
- - moonshot-v1-32k-vision
- - glm-5.2
- - eleven_v3/text-to-speech
- - babbage-002
- - claude-3-opus-20240229
- - gemini-3-pro-preview-11-2025
- - text-embedding-3-small
- - doubao-seed-2-0-mini-260428
- - deepseek-ocr-251023
- - Doubao-1.5-pro-32k
- - gemini-3-pro-image-preview-4k
- - kimi-k2
- - mercury-2.5
- - aion-2.0
- - mimo-v2.6-pro
- - gpt-4-32k
- - muse-spark-1.1
- - deepseek-reasoner
- - veo_3_1-fast
- - deepseek-v3-250324
- - gemini-3-pro-preview
- - doubao-seed-2-0-lite-260215
- - grok-3-deepsearch
- - gpt-5-chat
- - qwen-2.5-7b-instruct
- - gpt-4o-transcribe-diarize
- - seed-2.0-code
- - viduq2-pro
- - claude-opus-4-1
- - qwen-image-plus-2026-01-09
- - doubao-seed-2-1-pro-260628
- - gpt-5.4-mini-high-openai-compact
- - BAAI/bge-reranker-v2-m3
- - sora_video2-pro
- - hy4-preview
- - ERNIE-3.5-8K
- - grok-code-fast-1
- - gpt-5.1-codex-mini
- - gemini-2.5-pro-thinking-128
- - text-embedding-3-large
- - seedance-2.5
- - speech-02-hd
- - gpt-5.6-sol-ultra-openai-compact
- - abab5.5-chat
- - kling-custom-voices
- - grok-3-fast
- - gpt-5
- - nemotron-3.5-super-vl
- - viduq3
- - z-image-turbo
- - gpt-5.6-sol-xhigh
- - aqa
- - gpt-5.6-luna-max-openai-compact
- - qwen3-vl-32b-instruct
- - gemini-2.5-flash-lite
- - deepseek-r1-250528
- - llama-3.1-405b-instruct
- - grok-imagine-video-1.5-preview
- - codex-mini-2025-05-16
- - qwen-math-plus-latest
- - qwen3-max-2025-09-23
- - moonshot-v1-8k
- - ERNIE-Speed-8K
- - doubao-seed-1-6-250615
- - eleven_turbo_v2/text-to-speech
- - gpt-5.6-terra-openai-compact
- - mimo-v2.6-flash
- - cydonia-24b-v4.1
- - claude-fable-5.2
- - [次]gemini-3.8-flash
- - claude-haiku-5.5
- - gpt-5.6-sol-xhigh-openai-compact
- - kling-image-recognize
  - l3-lunaris-8b
- - sora_video2
- - solar-pro-3
+ - qwen3.6-max
+ - gpt-6.2-astra
+ - gpt-5.6-luna-max-openai-compact
+ - qwen-image-plus-2026-01-09
+ - veo_3_1
  - nemotron-3-ultra-550b-a55b
- - wan2.2-i2v
- - gpt-5-pro
- - eleven_multilingual_v2/text-to-speech
- - aion-3.0
- - gemini-pro
- - gpt-4o-mini-realtime-preview
- - grok-4.20-0309-non-reasoning
- - qwen-image-edit-2509
- - qwen3.7
- - nai-diffusion-4-full
- - qwen-plus-latest
- - qwen3-coder-30b-a3b
- - llama-2-7b
- - MiniMax-Voice-Design
- - gpt-5.3-chat
- - qwen3.6-35b-a3b
- - step-3.5-flash
- - gpt-6.1-terra
- - gpt-image-1.5
- - grok-4.20-multi-agent
- - seed-2-1-turbo
- - mercury-2
- - qwen-coder-plus-latest
- - gpt-5-codex
- - nemotron-3.5-content-safety
- - mj_blend
- - qwen3
- - mistral-small-3.2-24b-instruct
- - gpt-image-2-h
- - gpt-4o-realtime
- - gemini-3.1-flash-lite-image-token
- - pixverse-lipsync
- - deepseek-v4-flash-0731
- - qwen-plus-2025-01-25
- - gpt-4o-audio-preview
- - grok-3-mini-fast
- - doubao-seed-1-8-251215
- - gemini-2.5-flash-lite-preview-09
- - aion-rp-llama-3.1-8b
- - glm-4-airx
- - kling-motion-control
- - Doubao-vision-pro-32k
- - qwen-turbo-0919
- - gemini-omni-flash-preview
- - grok-4.6
- - qvq-max
- - qwq-72b-preview
- - claude-opus-4.6
- - gemini-2.5-flash-image-token
- - qwen-mt-image
- - qwen3.7-flash
- - kling-advanced-custom-elements
- - pixverse-modify
- - gpt-5.5-openai-compact
- - qwen3.5-35b-a3b
- - gpt-6-astra
- - doubao-seedance-2-5-260628
- - mj_pan
- - grok-4-0709
- - o3
- - gemini-2.5-pro-preview-06-05
- - gpt-4o-mini-search-preview
  - o3-mini-2025-01-31
- - viduq3-turbo
- - eleven_flash_v2_5/text-to-speech
- - grok-4
- - kling-3.0-turbo
- - deepseek-v4-pro
- - eleven_monolingual_v1/text-to-speech
- - llama-3-70b
- - ling-3.1-flash
- - qwen3-coder-flash
- - o3-deep-research
- - deepseek-v3.1-terminus
- - doubao-seedream-4-0-250828
- - kimi-k3.1-pro
- - gpt-3.5-turbo-instruct
- - gpt-5.6-sol-medium-openai-compact
- - glm-5.3-prime
- - seed-1.6
- - gpt-6-luna
- - gpt-5.5-low-openai-compact
- - qwen-image-edit-plus
- - remm-slerp-l2-13b
- - chat-latest
- - qwen3-rerank
- - gpt-image-2.5-sunburst-c
- - gpt-image-2.5-sunburst-client
- - o3-mini
- - moonshot-v1-32k
+ - claude-3-5-sonnet-20241022
+ - qwen-coder-turbo-latest
+ - gpt-3.5
+ - SparkDesk-v2.1
+ - grok-2-vision
+ - gpt-5.6-sol-xhigh
+ - kling-multi-elements
+ - gpt-5.6-luna-openai-compact
+ - qwen-coder-plus
  - wan2.6-i2v
- - gemini-robotics-er-1.5-preview
- - viduq1
+ - llama-2-7b
+ - magnum-v4-72b
+ - qwen-math-plus
+ - qwen-image-3.0
  - gpt-4
- - beam-1.0-501b-a23b
- - pixverse-video
- - gpt-5.6-terra-max-openai-compact
- - viduq2-turbo
- - qvq-plus
- - netease-youdao/bce-reranker-base_v1
- - seed-2.0-mini
+ - gemma-3n-e2b-it
  - mj_upload
- - gpt-4o-search-preview
- - gemini-3-flash-preview
- - gpt-image-1
- - minimax-m2-her
+ - qwen-turbo-2025-07-15
+ - dall-e-2
+ - gpt-5.6-sol-xhigh-openai-compact
+ - chat-latest
  - gpt-5.4-xhigh
- - qwen-plus
- - laguna-s-2.1
+ - gpt-5.1
+ - gemma-3-27b-it
+ - wan2.2-i2v
+ - minimax-01
+ - phi-4
+ - grok-4-fast
+ - grok-imagine-image-2.0
+ - claude-opus-5.5
+ - qwen3.5-plus-2026-02-15
+ - claude-opus-4.6
+ - gpt-image-2.5-sunburst-h
+ - eleven_v3/text-to-speech
+ - claude-opus-4-1
+ - text-embedding-ada-002
+ - gpt-5.6-sol-low-openai-compact
+ - qwen-2.5-coder-32b-instruct
+ - qwen-max-latest
+ - gpt-realtime
+ - minimax-m2-her
+ - qwen3-rerank
+ - doubao-seed-2-0-pro-260215
+ - mimo-v2.5
+ - deepseek-v4-pro
+ - glm-4.6v
+ - morph-v3-fast
+ - relace-search
+ - gemini-2.5-pro-thinking-128
+ - gpt-4o-mini-audio
+ - gpt-5.5-low-openai-compact
+ - deepseek-chat
+ - glm-4.7
+ - gemini-embedding-001
+ - qwen3
+ - doubao-seed-2-0-mini-260215
+ - o1-preview
+ - weaver
+ - qwen3-30b-a3b-thinking-2507
+ - ling-3.0-flash
+ - gpt-6-luna
+ - claude-sonnet-5.5
+ - qwen-flash
+ - SparkDesk-v1.1
+ - wan2.7-image-pro
+ - qwen-image-edit
+ - llama-3.2-3b-instruct
+ - qwen-plus-latest
+ - qwen3-max-2025-09-23
+ - glimpse
+ - eleven_multilingual_v2/text-to-speech
+ - gpt-realtime-mini
+ - qwen-image-edit-plus-2025-10-30
+ - suno_music_open
+ - ERNIE-Speed-8K
+ - seed-2-1-turbo
+ - qwen3-next-80b-a3b
+ - moondream3-preview
+ - gpt-chat-latest
+ - gemini-3-pro-preview-11-2025
+ - gemini-3.1-flash-lite-image
+ - mimo-v2.6-flash
+ - moonshot-v1-128k-vision
+ - mistral-small-3.2-24b-instruct
+ - schematron-v2-small
+ - gemini-4-argon
+ - gpt-6-astra
+ - doubao-seedream-5-0-260128
+ - claude-opus-4.8
+ - doubao-1-5-ui-tars-250428
+ - mistral-saba
+ - gpt-5.4-mini-xhigh-openai-compact
+ - flux-1.1-pro
+ - ling-3.1-flash
+ - qwen3.8-max-0902
+ - kling-custom-elements
+ - llama-2-70b
+ - qwen-image-edit-plus-2025-12-15
+ - hunyuan-a13b-instruct
+ - gpt-audio-mini
+ - gpt-5.4
+ - gemini-3.1-flash-image-c
+ - muse-wonder-1.0
+ - mj_reroll
+ - hy3
+ - gemma-4-31b
+ - gemini-pro-latest
+ - gpt-4-turbo
+ - grok-3-mini-fast
+ - veo_3_1-fast
+ - gpt-5.6-terra-medium-openai-compact
+ - chatgpt-4o-latest
+ - gpt-5.6-sol-medium-openai-compact
+ - ling-3.0-flash-vl
+ - Doubao-vision-pro-32k
+ - gpt-5.3-chat
+ - qwen3-embedding-8b
+ - minimax-m2.7
+ - gemini-4-hydrogen
+ - gpt-4.1-mini
+ - qwen-plus-2025-04-28
+ - viduq2-turbo
+ - deepseek-r1-250528
+ - solar-pro-3
+ - claude-fable-5.1
+ - gemini-2.5-flash-image-token
+ - claude-3-opus-20240229
+ - wanx2.1-t2v
+ - gemini-3-flash
+ - gpt-4o-audio
+ - qwen3.5-35b-a3b
+ - qwen-coder-plus-1106
+ - reka-flash-3
+ - mj_zoom
+ - tts-1
+ - qwq-plus-2025-03-05
+ - minimax-m3
+ - claude-opus-4.5
+ - o1-mini
+ - happyhorse-1.0-t2v
+ - deepseek-v3.1-terminus
+ - solar-pro4
+ - qwen-mt-plus
+ - pixverse-multi-transition
+ - gpt-5.6-sol
+ - doubao-seed-1-6-250615
+ - o3-deep-research
+ - claude-sonnet-4.5
+ - qwen3.8-flash
+ - qwen3-8b
+ - minimax-m2.1
+ - step-3.5-flash
+ - kimi-k2-turbo
+ - gpt-5-codex
+ - audio1.0
+ - mj_low_variation
  - deepseek-r1
+ - aqa
+ - gpt-4o-mini-transcribe
+ - grok-imagine-image
+ - qwen3-235b-a22b
+ - doubao-seedance-2-5-260628
+ - seed-2.0-mini
+ - grok-3-reasoner
+ - gemini-2.5-flash-lite
+ - lfm-2.5-24b-a2b
+ - minimax-m3.1-flash
+ - claude-sonnet-5
+ - qvq-max-latest
+ - viduq1
+ - doubao-seed-1-6-thinking-250715
+ - kling-video
+ - eleven_ttv_v3/voice-design
+ - pixverse-lipsync
+ - doubao-seed-2-0-lite-260215
+ - qwen-2.5-7b-instruct
+ - kling-image-recognize
+ - kling-audio
+ - gpt-4o-transcribe
+ - gemini-3.1-flash-lite
+ - gemini-3.1-flash-image-preview-4k
+ - llama-3.1-405b-instruct
+ - doubao-seed-1-6-flash-250828
+ - gpt-5.4-mini-openai-compact
+ - grok-4
+ - kimi-k3.1-pro
+ - gemini-3.1-flash-tts-preview
+ - eleven_turbo_v2/text-to-speech
+ - gpt-image-1.5
+ - gpt-5.6-terra-ultra
+ - grok-4.1
+ - aion-3.5
+ - gemma-3-12b-it
+ - doubao-seed-2-0-code-preview-260215
+ - deepseek-v4-flash-0731
+ - gpt-audio-1.5
+ - hy3-preview
+ - gemini-1.5-flash
+ - doubao-seedream-4-0-250828
+ - o3-mini
+ - glm-4.6
+ - doubao-1.5-vision-lite-250315
+ - gpt-5.6-luna-medium-openai-compact
+ - laguna-xs-2.1
+ - doubao-seedream-3-0-t2i-250415
+ - deepseek-v4-flash
+ - gpt-4o-audio-preview-2024-12-17
+ - glm-5.3-prime
+ - babbage-002
+ - perceptron-mk1
+ - gpt-5.4-low-openai-compact
+ - qwen3.7-flash
+ - claude-haiku-4.5
+ - glm-5-turbo
+ - remm-slerp-l2-13b
+ - gpt-5.3-codex
+ - qwen3-30b-a3b
+ - gpt-image-1-mini
+ - nano-banana-flash
+ - gemma-3-1b-it
+ - gpt-4o-mini-search
+ - deepseek-v3-1-think-250821
+ - deep-research-pro-preview-12-2025
+ - nemotron-3.5-lightning
+ - vidu2.0
+ - gpt-image-2.5-flare-client
+ - qwen-math-turbo
+ - eleven_multilingual_ttv_v2/voice-design
+ - grok-imagine-video-1.5-preview
+ - ERNIE-Speed-128K
+ - qwen3.5-plus
+ - gpt-image-2-client
+ - gemini-2.5-flash-native-audio-preview-12-2025
+ - doubao-1-5-thinking-vision-pro-250428
+ - grok-imagine-video
+ - qwen3-vl-32b
+ - speech-2.8-hd
+ - gemma-3-4b-it
+ - gpt-5.6-luna
+ - eleven_flash_v2_5/text-to-speech
+ - gpt-5.6-terra-low-openai-compact
+ - ERNIE-3.5-8K
+ - gpt-5.4-nano
+ - beam-1.0-501b-a23b
+ - qwen-vl-max
+ - mimo-v2.5-pro
+ - gpt-5-pro
+ - gpt-4.1-nano
+ - doubao-seed-1-8-251228
+ - gemini-3-pro-image-preview
+ - Qwen/Qwen3-Reranker-0.6B
+ - nemotron-3.5-super-vl
+ - llama-guard-4-12b
+ - grok-4.3
+ - qwen-coder-plus-latest
+ - qwen2.5-vl-72b-instruct
+ - gpt-5.6-terra
+ - aion-rp-llama-3.1-8b
+ - kimi-k2-instruct
+ - sora_video2
+ - perceptron-mk1.5
+ - qwen3-235b-a22b-instruct-2507
+ - qwen-plus-2025-07-14
+ - gemini-flash-latest
+ - hy-mt2-1.8b
+ - vidu-tts
+ - gpt-4-turbo-preview
+ - qwen3.5
+ - gpt-5.5
+ - deepseek-v4-pro-0813
+ - qwen3-coder-30b-a3b-instruct
+ - qwen3-vl-30b-a3b
+ - gemini-2.5-pro
+ - claude-3-haiku
+ - computer-use-preview
+ - o4-mini
+ - gemini-3.5-flash
+ - pixverse-restyle
+ - gpt-5.2-chat-latest
+ - flux.1-kontext-pro
+ - eleven_monolingual_v1/text-to-speech
+ - muse-spark-1.3
+ - deepseek-ocr-251023
+ - cydonia-24b-v4.1
+ - command-r-plus-08-2024
+ - claude-fable-5
+ - gpt-5.5-medium-openai-compact
+ - gpt-audio
+ - wan2.2-t2v
+ - nex-n2.5-mini
+ - llama-3.1-8b-instruct
+ - qwen-image-2.0-pro-2026-03-03
+ - qwen-image
+ - gemini-3.1-flash-image-preview-2k
+ - glm-4-long
+ - mercury-2.5
+ - doubao-seed-1-6-vision-250815
+ - gemini-robotics-er-1.5-preview
+ - gpt-5.6-sol-openai-compact
+ - qwen-image-edit-2509
+ - seedance-2.5
+ - veo_3_1-components
+ - glm-5.1
+ - gpt-5.2-codex
+ - gpt-4-vision
+ - ERNIE-4.0-8K
+ - doubao-seededit-3-0-i2i-250628
+ - gpt-image-2.5-flare-h
+ - qwq-plus
+ - muse-spark-1.2
+ - gpt-5.5-openai-compact
+ - omni-fast-v2v
+ - gpt-5.2
+ - qwen-image-2.0
+ - gpt-5.6-terra-xhigh
+ - gemini-3.1-pro-preview
+ - qwen-mt-image
+ - wan2.6-t2v
+ - kling-omni-video
+ - gpt-image-2.5-sunburst
+ - qwen3-coder-next
+ - gpt-4o-mini
+ - gpt-4o-mini-realtime
+ - kling-custom-voices
+ - claude-opus-4.7
+ - deepseek-r1-0528
+ - Doubao-vision-lite-32k
+ - gpt-3.5-turbo-16k
+ - moondream3.1-9b-a2b
+ - gpt-3.5-turbo-instruct
+ - mistral-nemo
+ - solar-mini4
+ - gemini-1.5-pro
+ - gpt-5.4-mini
+ - whisper-1
+ - gpt-5.1-codex-mini
+ - nai-diffusion-4-full
+ - yi-vision-v2
+ - gemini-2.0-flash-lite-001
+ - gpt-4-1106
+ - gpt-3.5-turbo-1106
+ - qwen3-14b
+ - nemotron-3.5-content-safety
+ - sora_video2-pro
+ - qwen3-235b-a22b-thinking-2507
+ - grok-3
+ - Doubao-1.5-pro-32k
+ - gpt-5.6-sol-high-openai-compact
+ - gpt-5.6-terra-max-openai-compact
+ - gpt-image-2.5-c
+ - qwen3-coder-flash
+ - gpt-3.5-turbo-0125
+ - gpt-5
+ - gemini-3.1-flash-lite-preview
+ - qvq-plus
+ - gpt-5.4-mini-medium-openai-compact
+ - deepseek-v3.2-exp
+ - gemini-3.1-flash-lite-image-token
+ - nova-micro-v1
+ - gemini-3-flash-preview
+ - grok-1.5-video
+ - qwen3-30b-a3b-think
+ - gpt-image-2.5-flare-c
+ - gemini-4-carbon
+ - deepseek-v3-250324
+ - grok-4-0709
+ - glm-4.7-flash
+ - kling-3.0-turbo
+ - deepseek-v3
+ - mercury-2
+ - hy4-preview
+ - nova-2-lite-v1
+ - deepseek-v3.1
+ - gpt-4o-mini-search-preview
+ - qwen3.7
  - pixverse-mask-selection
  - gpt-5.2-chat
- - llama-3.2-3b-instruct
- - gemini-2.5-flash-preview-04-17
- - gemini-1.5-pro
- - nex-n2.5-mini
- - claude-fable-5.1
- - palmyra-x5
- - gpt-4o-mini
- - glimpse
- - nova-micro-v1
- - qwen-plus-0919
- - mj_variation
- - gemini-pro-latest
- - gpt-image-2.5-flare-c
- - claude-fable-5
- - gemini-3-flash
- - qwen-2.5-coder-32b-instruct
- - gpt-audio-mini
- - grok-3-deepersearch
- - minimax-m2.1
- - glm-4.7
- - qwen3.8-2.4t-a95b
- - gpt-5.4-low-openai-compact
- - doubao-seed-1-6-thinking-250715
- - qwen-plus-2025-04-28
- - gpt-5.4-mini-xhigh
- - nova-pro-v1
- - qwen-coder-plus
- - o4
- - o1-mini
- - qwen3.6-plus
- - tts-1-1106
- - hy-mt2-1.8b
- - mj_imagine
- - doubao-seed-2-0-pro-260215
- - ERNIE-Speed-128K
- - aion-3.0-mini
- - qwen-mt-plus
- - inkling
- - gpt-5.6-terra-high-openai-compact
- - happyhorse-1.0-video-edit
- - tts-1-hd
- - o1-preview
- - SparkDesk-v1.1
- - qwen-vl-max-2025-08-13
- - speech-2.8-turbo
- - aion-3.5
- - claude-opus-4.5
- - qwen3.5-397b-a17b
- - wan2.2-t2v
- - gpt-5.4-nano
- - viduq3-mix
- - qwen3-coder
- - mistral-medium-3.1
- - gpt-3.5-turbo-0125
- - doubao-seed-2-1-turbo-260628
- - gpt-image-2.5-flare-h
- - mistral-saba
- - qwen3-next-80b-a3b-instruct
- - qwen-math-turbo
- - gemini-3.1-flash-image-preview
- - claude-sonnet-4-20250514
- - deepseek-v3.1
- - gpt-chat-latest
- - grok-4.1-fast
- - gpt-5.4-mini-xhigh-openai-compact
- - glm-4.6v
- - gpt-5.1-codex
- - kling-audio
- - gpt-6-sol
- - dolphin-mistral-24b-venice-edition
- - muse-glimmer-30b
- - qwen3-8b
- - gpt-image-1-mini
- - llama-3.3-70b-instruct
- - llama-3.1-8b-instruct
- - gemma-3-27b-it
- - doubao-seed-1-8-251228
- - claude-opus-5.5
- - gemini-4-argon
- - glm-4
- - weaver
- - qwen-image-2.0-pro-2026-03-03
- - gpt-4o-mini-audio-preview
- - qwen-image-3.0
- - gpt-5.4-mini-medium-openai-compact
- - nova-premier-v1
- - skyfall-36b-v2
- - deepseek-v4-flash-vision-exp
- - gpt-image-2.5-flare
- - doubao-seed-1-6-thinking-250615
- - gpt-3.5-turbo
- - claude-3-7-sonnet-20250219
- - Qwen/Qwen3-Reranker-0.6B
- - doubao-1-5-ui-tars-250428
- - deepseek-v3
- - happyhorse-1.0-r2v
- - gpt-5-chat-latest
- - gpt-4-32k-0613
- - granite-4.2-8b
- - gemini-3.1-flash-lite-image
- - gemini-2.5-flash-native-audio-preview-09-2025
- - gpt-image-2.5-flare-client
- - gpt-image-2-c
- - kimi-k2.5
- - grok-4-fast
- - omni-fast
- - gpt-4.1-nano
- - kling-video-extend
- - Pro/BAAI/bge-reranker-v2-m3
- - doubao-1-5-thinking-vision-pro-250428
- - qwen-image-2.0
- - qwen3.5-122b-a10b
- - gpt-4-0125
- - gpt-5.6-luna-openai-compact
- - gemini-4-carbon
- - davinci-002
- - qwen-coder-turbo
- - veo_3_1
- - gpt-audio
- - minimax-m2.7
- - wanx2.1-t2v
- - pareto-26.10
- - nova-2-lite-v1
- - gpt-5.6-terra-xhigh
- - grok-1.5-video
- - grok-2-vision
- - gpt-5.6-terra-medium-openai-compact
- - grok-build-0.1
- - glm-4.5
- - gemini-3.1-flash-lite-preview
- - grok-4.20-0309
- - gpt-5.6-luna-xhigh-openai-compact
- - qwen-image-edit-plus-2025-12-15
- - nex-n2.5-pro
- - gemini-2.5-computer-use-preview-10-2025
+ - gpt-4-32k
+ - command-r7b-12-2024
+ - gpt-5-nano
+ - moonshot-v1-8k
  - pixverse-swap
- - deepseek-v3.2-speciale
- - claude-opus-4.8
- - doubao-seed-1-6-251015
- - o3-pro
- - qwen-turbo-2025-07-15
- - gpt-5.2-pro
- - doubao-seed-2-0-mini-260215
- - deepseek-chat-v3.1
- - qwen-math-turbo-0919
- - glm-5.3-flashx
- - qwen3-235b-a22b-instruct-2507
- - nemotron-3-nano-30b-a3b
- - mimo-v2.5
- - gpt-5.3-chat-latest
- - ERNIE-Functions-8K
- - claude-3-haiku
- - claude-opus-5
- - o1
+ - doubao-seed-1-6-thinking-250615
+ - deepseek-v3.2
+ - gpt-5.1-chat
+ - pixverse-video
+ - doubao-embedding-large-text-240915
+ - o3
+ - speech-2.8-turbo
+ - mj_blend
+ - codex-mini-2025-05-16
+ - mistral-large
+ - kling-video-extend
+ - viduq2
  - grok-3-mini
- - MiniMax-M2.7-highspeed
- - gemini-2.5-flash-native-audio-preview-12-2025
- - gpt-4.5-preview-2025-02-27
- - gpt-5.4-high-openai-compact
- - vidu-tts
- - SparkDesk-v3.5
- - qwen3-coder-plus
- - gpt-5.6-terra
- - gpt-realtime-1.5
+ - grok-build-0.1
+ - viduq1-classic
+ - kling-effects
+ - gpt-4o-realtime
+ - qwen-max-2025-01-25
+ - grok-4.7
+ - tts-1-1106
+ - step-3.7-flash
+ - l3.1-euryale-70b
+ - doubao-seed-1-6-251015
+ - eleven_flash_v2/text-to-speech
+ - glm-4.5v
+ - pixverse-mimic
+ - gemini-3-pro-image
+ - gpt-4o-all
+ - granite-4.0-h-micro
+ - claude-sonnet-4-20250514
+ - gemini-embedding-2
+ - grok-4.2
+ - gpt-3.5-turbo-instruct-0914
+ - gpt-5.4-mini-low-openai-compact
+ - claude-3-7-sonnet-20250219
+ - gpt-5-chat-latest
+ - gemini-2.5-computer-use-preview-10-2025
+ - aion-3.0
+ - mj_describe
+ - qwen-image-3.0-pro
+ - qwen-plus-2025-01-25
+ - qwen-plus
+ - gpt-image-1
+ - doubao-seed-1-8-251215
+ - gpt-4o
+ - gpt-6-sol
+ - gpt-6.1-terra
+ - pareto-26.10
  - muse-spark-open
- - claude-3-5-sonnet-20241022
- - gpt-5.4-openai-compact
- - gemini-embedding-001
- - schematron-v2-small
- - kling-avatar-image2video
- - mimo-v2.5-pro
- - llama-2-13b
- - gemini-2.5-flash
- - Doubao-1.5-vision-pro-32k
- - mimo-v2.6-pro-ultraspeed
+ - gpt-4o-search-preview
+ - qwen-coder-turbo-0919
+ - qwen3.6-max-preview
+ - kling-omni-image
+ - gpt-5.6-luna-xhigh
+ - abab5.5-chat
+ - suno_uploads
+ - gpt-4o-mini-audio-preview
+ - qwen3.8-omni-flash
+ - kimi-k2.6
+ - seed-2.0-lite
+ - step-5-preview
+ - Embedding-V1
+ - grok-4.20-multi-agent-0309
+ - nova-premier-v1
+ - doubao-seed-2-1-pro-260915
+ - moonshot-v1-32k
+ - viduq3-mix
+ - gpt-5-chat
+ - qwen3.6-flash
 
 ==================================================
 
@@ -1090,158 +1091,171 @@ Provider: G4FSpace
 ------------------------------
 URL: https://g4f.dev
 Label: None
-Model Count: 150
+Model Count: 163
 Models:
  - auto
  - srv_mwwi0gz1a5cf5449efec:openai/gpt-oss-120b
  - srv_mp5miql908c8738d71be:auto
  - srv_mrgy0nmbc8a86c407f17:models/gemini-3.5-flash-lite
+ - srv_mwxir8gv74d7265737f2:gpt-6-luna
+ - srv_mwvnwe1m0ddf970d82ac:nvidia/nemotron-3-ultra-550b-a55b
  - srv_monk1pkz433a519ff2be:openrouter/free
+ - srv_mwvnwe1m0ddf970d82ac:nvidia/nemotron-3.5-super-vl-120b-a12b
  - srv_mrgy0nmbc8a86c407f17:models/gemini-3.1-flash-lite
  - srv_mrgy0nmbc8a86c407f17:models/gemini-3.1-flash-lite-preview
- - srv_mrdypihj16e8b1776409:auto
  - srv_mrgy0nmbc8a86c407f17:models/gemini-flash-lite-latest
- - srv_mrgy0nmbc8a86c407f17:models/gemini-3-flash-preview
- - srv_mp5miql908c8738d71be:community/YoannDev90/vercel-nemotron-3.5-lightning:free
  - srv_mkom688d57c76d8a3542:qwen/qwen3.8-27b
- - srv_mp2huzrg06e426ad12f3:zai-org/GLM-5.3
+ - srv_mrgy0nmbc8a86c407f17:models/gemini-3-flash-preview
  - srv_mwxir8gv74d7265737f2:deepseek-v4-1-flash-1017
- - srv_mwvnwe1m0ddf970d82ac:moonshotai/kimi-k3.1-pro
  - srv_mrgynwuz08a167112109:grok-4.7:free
- - srv_mkom688d57c76d8a3542:openai/gpt-oss-20b
- - srv_mtkdrhxt45fe276b15c0:@cf/openai/gpt-oss-120b
- - srv_mwxir8gv74d7265737f2:gpt-6-luna
- - G4FSpace:srv_mrgy0nmbc8a86c407f17:models/gemini-3.5-flash
- - srv_mwvnwe1m0ddf970d82ac:nvidia/nemotron-3-ultra-550b-a55b
- - srv_mwvnwe1m0ddf970d82ac:mistralai/mistral-large-4-1t-a52b
- - srv_mwwi0gz1a5cf5449efec:openai/gpt-oss-20b
- - srv_mp2huzrg06e426ad12f3:deepseek-ai/DeepSeek-V4.1-Flash-1017
- - srv_monk1pkz433a519ff2be:baidu/ernie-5.5-flash-preview:free
- - srv_mwwi0gz1a5cf5449efec:qwen/qwen3.8-27b
- - srv_monk1pkz433a519ff2be:nvidia/nemotron-3-ultra-550b-a55b:free
- - srv_mrgxy5xec5aa99a83657:nutboy02/Qwen3.6-35B-A3B-Claude-4.7-Opus-abliterated-uncenfull:Q2_K_MTX
- - srv_mwxir8gv74d7265737f2:gemini-3-8-flash
- - srv_mp5miql908c8738d71be:community/Davizigjojo/FreeLLMAPI
- - srv_mrgynwuz08a167112109:crow-roleplay:free
- - srv_mrgy0nmbc8a86c407f17:models/gemini-4-hydrogen
- - srv_mtuxw5r5f3f333878946:gemini-3.6-flash:free
- - srv_mwvnwe1m0ddf970d82ac:nvidia/nemotron-3.5-lightning-30b-a3b
- - srv_mwwi0gz1a5cf5449efec:openai/gpt-oss-safeguard-20b
- - srv_mrgy0nmbc8a86c407f17:models/gemini-3.6-flash
- - srv_mkopv2kp2e0038cdf550:turbo
- - srv_mp1v9cyha31b95fa8c9a:z-ai/glm-4.5-flash
- - srv_msg6a4jw30fd44d2d156:gpt-oss:latest
- - srv_mrgy0nmbc8a86c407f17:models/gemini-3.5-flash
- - gpt-5
- - srv_mrgynwuz08a167112109:nemotron-3.5-lightning-30b-a3b-uncensored:free
- - deepseek-v4-flash
- - srv_mkp3v4pj6b8669965b41:auto
- - srv_mrgynwuz08a167112109:nemotron-3.5-bolt-e4b:free
- - srv_mv57e8714aedb1a00bf8:microsoft/bitnet-b1.58-2B-4T
- - claude-haiku-5-5-anthropic
- - srv_mrgy0nmbc8a86c407f17:models/gemini-flash-latest
- - srv_mrgynwuz08a167112109:gemma-4-31b-it:free
- - srv_mp2huzrg06e426ad12f3:deepseek-ai/DeepSeek-V4-Pro-0813
- - srv_mkom688d57c76d8a3542:openai/gpt-oss-120b
+ - srv_mrdypihj16e8b1776409:auto
  - srv_mlv668eaa6d92f50ff10:auto
  - srv_mrdypihj16e8b1776409:tongyi-mai/z-image-turbo
+ - srv_mkom688d57c76d8a3542:openai/gpt-oss-20b
+ - srv_mtkdrhxt45fe276b15c0:@cf/openai/gpt-oss-120b
+ - G4FSpace:srv_mrgy0nmbc8a86c407f17:models/gemini-3.5-flash
+ - srv_mp5miql908c8738d71be:community/YoannDev90/vercel-nemotron-3.5-lightning:free
  - srv_mve15k17fe3d549fd0b8:kilo-auto/free
- - srv_mrdypihj16e8b1776409:community/scriptsnsenses-sys/deepseek-v4-flash-0731
- - srv_mrgynwuz08a167112109:nemotron-3-ultra-550b-a55b-uncensored:free
- - pa:a17a2601:deepseek-v4.1-flash
- - deepseek/deepseek-v4-pro
- - srv_mlv668eaa6d92f50ff10:gemini-3.1-flash-lite
- - srv_monk1pkz433a519ff2be:particle-ai/particle-1:free
- - srv_monk1pkz433a519ff2be:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free
- - srv_mrgynwuz08a167112109:qwen3-14b:free
- - srv_mwvnwe1m0ddf970d82ac:poolside/laguna-xs-2.1
- - ChatGPT:auto
- - G4FSpace:srv_mrgynwuz08a167112109:caw/glm-5.3-flash-thinking:free
- - srv_mp5miql908c8738d71be:stealth/glyph-cluster
- - srv_mrdypihj16e8b1776409:flux
- - srv_mshje9s7533a218557ff:qwen3.6:35b
- - srv_mtsj8uzo97d3c0d49960:microsoft/bitnet-b1.58-2B-4T
- - srv_mwvnwe1m0ddf970d82ac:minimaxai/minimax-m3.1-flash
- - srv_mwvnwe1m0ddf970d82ac:stepfun-ai/step-5-preview
- - srv_mwwi0gz1a5cf5449efec:meta-llama/llama-prompt-guard-2-22m
- - deepseek-v4.1-flash
- - pa:f06eca84:llama3-8b
- - Nvidia:nvidia/nemotron-3-ultra-550b-a55b
- - srv_mkoqob5pfb6ff5ec61c2:gpt-audio
- - srv_monk1pkz433a519ff2be:recursive/flint-v1.0:free
- - srv_monk1pkz433a519ff2be:nvidia/nemotron-3.5-super-vl:free
- - srv_monk1pkz433a519ff2be:nvidia/nemotron-3.5-lightning:free
- - srv_monk1pkz433a519ff2be:liquid/lfm-3-1.7b:free
- - srv_mp2huzrg06e426ad12f3:deepseek-ai/DeepSeek-V3.2
- - srv_mp5miql908c8738d71be:vllm-sr/d3
- - srv_mp5miql908c8738d71be:sana
- - srv_mp5miql908c8738d71be:community/Saauf/mistral-large-4
- - srv_mrdypihj16e8b1776409:community/YoannDev90/vercel-nemotron-3.5-lightning:free
- - srv_mrdypihj16e8b1776409:stealth/glyph-cluster
- - srv_mrgxy5xec5aa99a83657:baytout3/gemma-4-12B-it-uncensored-opus4.7-cot-GGUF:q8_0
- - srv_mrgynwuz08a167112109:particle-1-uncensored:free
+ - srv_mrgy0nmbc8a86c407f17:models/gemini-4-hydrogen
+ - srv_mp2huzrg06e426ad12f3:zai-org/GLM-5.3
+ - srv_mrgynwuz08a167112109:crow-roleplay:free
+ - srv_mrdypihj16e8b1776409:z-image-turbo
+ - srv_mwwi0gz1a5cf5449efec:qwen/qwen3.8-27b
+ - srv_mlv668eaa6d92f50ff10:gemini-3-flash
+ - srv_mwvnwe1m0ddf970d82ac:nvidia/nemotron-3.5-lightning-30b-a3b
+ - srv_monk1pkz433a519ff2be:baidu/ernie-5.5-flash-preview:free
+ - srv_mwwi0gz1a5cf5449efec:openai/gpt-oss-20b
  - srv_mrgynwuz08a167112109:caw/glm-5.3-flash-thinking:free
+ - srv_mtuxw5r5f3f333878946:gemini-3.6-flash:free
+ - srv_mp2huzrg06e426ad12f3:deepseek-ai/DeepSeek-V4.1-Flash-1017
+ - srv_mrgynwuz08a167112109:nemotron-3-ultra-550b-a55b-uncensored:free
+ - srv_mwvnwe1m0ddf970d82ac:mistralai/mistral-large-4-1t-a52b
+ - srv_mwvnwe1m0ddf970d82ac:stepfun-ai/step-5-preview
  - srv_mtsj8uzo97d3c0d49960:poe/Gemma-4-31B
- - srv_mvi8x0lo7e51b06cf96c:kilo-auto/free
- - srv_mvi8x0lo7e51b06cf96c:nvidia/nemotron-3.5-super-vl:free
- - srv_mwvnwe1m0ddf970d82ac:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning
- - srv_mwvnwe1m0ddf970d82ac:nvidia/nemotron-3.5-super-vl-120b-a12b
- - srv_mwvnwe1m0ddf970d82ac:nvidia/nemotron-3.5-bolt-e4b
- - srv_mwvnwe1m0ddf970d82ac:z-ai/glm-5.3-flash
- - srv_mwwi0gz1a5cf5449efec:allam-2-7b
- - pa:08ee6688:LongCat-2.5-Agent
- - srv_mkom688d57c76d8a3542:openai/gpt-oss-safeguard-20b
- - srv_mkom688d57c76d8a3542:meta-llama/llama-prompt-guard-2-22m
- - srv_mp2huzrg06e426ad12f3:zai-org/GLM-5.2
- - srv_mp5miql908c8738d71be:community/YoannDev90/nvidia-mistral-large-4-1t-a52b:free
- - srv_mp5miql908c8738d71be:community/scriptsnsenses-sys/deepseek-v4-flash-0731
- - srv_mrdypihj16e8b1776409:qwen/qwen3guard-gen-8b
- - srv_mrgxy5xec5aa99a83657:llama3.2:latest
+ - srv_mwvnwe1m0ddf970d82ac:moonshotai/kimi-k3.1-pro
+ - srv_mwwi0gz1a5cf5449efec:openai/gpt-oss-safeguard-20b
+ - z-ai/glm-5.3-flash
+ - srv_mwxir8gv74d7265737f2:gemini-3-8-flash
+ - srv_mp2huzrg06e426ad12f3:google/gemma-4-31B-it
+ - srv_mrgynwuz08a167112109:qwen3-14b:free
+ - srv_mp5miql908c8738d71be:community/Saauf/mistral-large-4
+ - srv_mtsj8uzo97d3c0d49960:microsoft/bitnet-b1.58-2B-4T
+ - srv_mp5miql908c8738d71be:stealth/glyph-cluster
  - srv_mrgynwuz08a167112109:ernie-5.5-flash-preview:free
- - srv_mrgynwuz08a167112109:nemotron-3.5-super-vl-120b-a12b:free
- - srv_msgbae6y120ad415d4bf:gemma4:31b
- - srv_msgcl4vs6336675136db:gemma3:12b
- - srv_mtcmurvv28a020e060d2:glm-5.3-flash
- - srv_mtcmurvv28a020e060d2:logfare/auto
- - srv_mtkdrhxt45fe276b15c0:@cf/aisingapore/gemma-sea-lion-v4-27b-it
- - srv_mtkdu5zq91b0d56c3083:glm-5.3-flash
- - srv_mtsj8uzo97d3c0d49960:osaii/ultrafast-experimental
+ - srv_mtcmurvv28a020e060d2:deepseek-v4.1-flash
+ - srv_monk1pkz433a519ff2be:nvidia/nemotron-3-ultra-550b-a55b:free
+ - srv_msg6a4jw30fd44d2d156:gpt-oss:latest
+ - srv_mp5miql908c8738d71be:community/Davizigjojo/FreeLLMAPI
+ - srv_mrgy0nmbc8a86c407f17:models/gemini-3.5-flash
+ - srv_mrgy0nmbc8a86c407f17:models/gemini-3.6-flash
+ - pa:6b43f927:chat-model-reasoning-with-search
+ - srv_mlv668eaa6d92f50ff10:gemini-3.1-flash-lite
+ - srv_mp2huzrg06e426ad12f3:deepseek-ai/DeepSeek-V4-Pro-0813
+ - srv_mp5miql908c8738d71be:vllm-sr/d3
+ - srv_mrgxy5xec5aa99a83657:nutboy02/Qwen3.6-35B-A3B-Claude-4.7-Opus-abliterated-uncenfull:Q2_K_MTX
  - srv_mve15k17fe3d549fd0b8:openrouter/free
- - srv_mwvnwe1m0ddf970d82ac:nvidia/ising-calibration-1.5-31b
- - srv_mwvnwe1m0ddf970d82ac:nvidia/llama-3.1-nemotron-safety-guard-8b-v3
- - Qwen:qwen3.8-max
- - pa:fec3c477:gpt-5
- - OpenRouterFree:particle-ai/particle-1:free
- - G4FSpace:srv_mrdypihj16e8b1776409:deepseek/deepseek-v4.1-flash-1017
- - G4FSpace:srv_mwxir8gv74d7265737f2:gemini-3-8-flash
- - Airforce:deepseek-v4.1-flash-1017
- - GLM:GLM-5.4
- - GLM:GLM-5.3-Flash
- - chat-model-reasoning
- - AnyProvider:gemini-2.5-pro
- - z-ai/glm-5.3
- - G4FSpace:srv_mrgy0nmbc8a86c407f17:models/gemini-3.7-flash
- - G4FSpace:srv_mrgy0nmbc8a86c407f17:models/gemini-flash-lite-latest
- - G4FSpace:srv_mrgy0nmbc8a86c407f17:models/gemini-3.6-flash
- - G4FSpace:srv_mtuxw5r5f3f333878946:gemini-3.6-flash:free
- - G4FSpace:srv_mrdypihj16e8b1776409:auto
- - srv_mp2huzrg06e426ad12f3:moonshotai/Kimi-K2.6
- - srv_mp5miql908c8738d71be:community/pegalink/jimmy
- - srv_mrgxy5xec5aa99a83657:gpt-4o:latest
- - srv_mrgy0nmbc8a86c407f17:models/gemini-3.7-flash
- - srv_mrgy0nmbc8a86c407f17:models/gemini-3.8-flash
+ - srv_mwvnwe1m0ddf970d82ac:z-ai/glm-5.3-flash
+ - gpt-5
+ - srv_mrgxy5xec5aa99a83657:gpt-oss:20b
  - srv_mrgynwuz08a167112109:laguna-xs-2.1-uncensored:free
+ - srv_mwvnwe1m0ddf970d82ac:minimaxai/minimax-m3.1-flash
+ - srv_mwvnwe1m0ddf970d82ac:poolside/laguna-xs-2.1
+ - srv_mkom688d57c76d8a3542:openai/gpt-oss-120b
+ - srv_mkopv2kp2e0038cdf550:turbo
+ - srv_mkp3v4pj6b8669965b41:auto
+ - srv_mtkdu5zq91b0d56c3083:logfare/auto
+ - G4FSpace:srv_mtuxw5r5f3f333878946:gemini-3.6-flash:free
+ - claude-haiku-5-5-anthropic
+ - moonshotai/kimi-k3
+ - srv_mp1v9cyha31b95fa8c9a:z-ai/glm-4.5-flash
+ - srv_mp5miql908c8738d71be:community/pegalink/jimmy
+ - srv_mtcmurvv28a020e060d2:logfare/auto
+ - srv_mv57e8714aedb1a00bf8:microsoft/bitnet-b1.58-2B-4T
+ - LongCat-2.5-Agent
+ - pa:706d0f6a:deepseek/deepseek-v4-flash
+ - pa:fec3c477:deepseek-v4-flash
+ - pa:fec3c477:claude-haiku-5-5-anthropic
+ - srv_monk1pkz433a519ff2be:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free
+ - srv_mp2huzrg06e426ad12f3:deepseek-ai/DeepSeek-V3.2
  - srv_mrgynwuz08a167112109:hy4-flash:free
+ - srv_mrgynwuz08a167112109:nemotron-3.5-lightning-30b-a3b-uncensored:free
+ - srv_mwvnwe1m0ddf970d82ac:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning
+ - srv_mwwi0gz1a5cf5449efec:allam-2-7b
+ - GeminiPro:models/gemini-4-hydrogen
+ - deepseek-v4.1-flash
+ - G4FSpace:GeminiPro:models/gemini-4-hydrogen
+ - G4FSpace:srv_mv57e8714aedb1a00bf8:poe/Gemma-4-31B
+ - G4FSpace:G4FSpace:srv_mtuxw5r5f3f333878946:gemini-3.6-flash:free
+ - G4FSpace:srv_mwxir8gv74d7265737f2:gemini-3-8-flash
+ - srv_monk1pkz433a519ff2be:nvidia/nemotron-3.5-lightning:free
+ - srv_mp1v9cyha31b95fa8c9a:minimaxai/minimax-m3.1-flash
+ - srv_mp2huzrg06e426ad12f3:moonshotai/Kimi-K2.6
+ - srv_mp2huzrg06e426ad12f3:deepseek-ai/DeepSeek-V4-Pro
+ - srv_mp5miql908c8738d71be:community/Brybod123/bryllm-qwen35-08b
+ - srv_mp5miql908c8738d71be:qwen/qwen3guard-gen-8b
+ - srv_mp5miql908c8738d71be:respan/span-01-lite
+ - srv_mp5miql908c8738d71be:sana
+ - srv_mrgynwuz08a167112109:nemotron-3.5-bolt-e4b:free
+ - srv_mrgynwuz08a167112109:step-5-preview:free
  - srv_msfyk96pc643c1db84e7:huggingface.co/mradermacher/Qwen3-psychological-reasoning-8B-GGUF:latest
+ - srv_mtkdrhxt45fe276b15c0:@cf/meta/llama-3.3-70b-instruct-fp8-fast
+ - deepseek-v4-flash
+ - G4FSpace:srv_mrgynwuz08a167112109:caw/glm-5.3-flash-thinking:free
+ - ChatGPT:auto
+ - llama3-8b
+ - Grok:fast
+ - G4FSpace:G4FSpace:srv_mrgy0nmbc8a86c407f17:models/gemini-3.6-flash
+ - chat-model-reasoning-with-search
+ - pa:706d0f6a:deepseek/deepseek-v4-pro
+ - GLM:GLM-5.3
+ - Pollinations:google/gemini-4-argon
+ - gpt-6-luna
+ - srv_monk1pkz433a519ff2be:nvidia/nemotron-3.5-super-vl:free
+ - srv_monk1pkz433a519ff2be:liquid/lfm-3-1.7b:free
+ - srv_mp2huzrg06e426ad12f3:zai-org/GLM-5.3-Flash
+ - srv_mrdypihj16e8b1776409:community/YoannDev90/vercel-nemotron-3.5-lightning:free
+ - srv_mrdypihj16e8b1776409:flux
+ - srv_mrdypihj16e8b1776409:kontext
+ - srv_mrgxy5xec5aa99a83657:llama3.2:latest
+ - srv_mrgy0nmbc8a86c407f17:models/gemini-3.8-flash
+ - srv_mrgy0nmbc8a86c407f17:models/gemini-flash-latest
+ - srv_mrgynwuz08a167112109:particle-1-uncensored:free
+ - srv_mrgynwuz08a167112109:nemotron-3.5-super-vl-120b-a12b:free
+ - srv_mrgynwuz08a167112109:mistral-large-4-1t-a52b:free
+ - srv_mrgynwuz08a167112109:deepseek-v4-flash-0731-thinking:free
+ - srv_mrgynwuz08a167112109:gemma-4-e4b-it-ultra-uncensored-aggresive:free
+ - srv_msgbae6y120ad415d4bf:gemma4:31b
+ - srv_mshje9s7533a218557ff:qwen3.6:35b
+ - srv_msodtge1d1ab7842cca7:mistral:7b
+ - srv_mtuxw5r5f3f333878946:gemini-3.5-flash-lite:free
+ - srv_mv57e8714aedb1a00bf8:poe/Gemma-4-31B
+ - srv_mwvnwe1m0ddf970d82ac:nvidia/nemotron-3.5-bolt-e4b
+ - G4FSpace:srv_mrgy0nmbc8a86c407f17:models/gemini-3.6-flash
+ - Qwen:qwen3.8-max
+ - G4FSpace:AnyProvider:gemini-2.5-pro
+ - deepseek/deepseek-v4-flash
+ - pa:a17a2601:deepseek-v4.1-flash
+ - Grok:auto
+ - Pollinations:google/gemini-4-neon
+ - Perplexity:claude37sonnetthinking
+ - Arena:deepseek-v4.1-flash-high
+ - Arena:ergo-1.0
+ - xiaomi/mimo-v2.6-pro
+ - srv_monk1pkz433a519ff2be:recursive/flint-v1.0:free
+ - srv_mp2huzrg06e426ad12f3:deepseek-ai/DeepSeek-V4-Flash-0731
+ - srv_mrdypihj16e8b1776409:stealth/glyph-cluster
+ - srv_mrdypihj16e8b1776409:klein
+ - srv_mrgxy5xec5aa99a83657:gpt-4o:latest
+ - srv_mrgynwuz08a167112109:qwen3.6-35b-a3b-uncensored-aggressive:free
+ - srv_mrgynwuz08a167112109:minimax-m3.1-flash:free
  - srv_msgckvod661adcf0fff2:richardyoung/olmocr2:7b-q8
+ - srv_msgcl4vs6336675136db:gemma3:12b
  - srv_msiz1vnw0519167c405b:verif_sys:latest
  - srv_msiz2s298aa21e06576e:ministral-3:14b
- - srv_msiz369e9080b29d80ad:gemma3:4b
- - srv_msodtge1d1ab7842cca7:gemma4:12b
- - srv_mtcmurvv28a020e060d2:deepseek-v4.1-flash
  - srv_mtkdrhxt45fe276b15c0:@cf/qwen/qwen3.8-27b
- - srv_mtkdu5zq91b0d56c3083:logfare/auto
- - srv_mv57e8714aedb1a00bf8:poe/Gemma-4-31B
+ - srv_mwvnwe1m0ddf970d82ac:nvidia/ising-calibration-1.5-31b
+ - srv_mwvnwe1m0ddf970d82ac:thinkingmachines/inkling-2-small
+ - srv_mwwi0gz1a5cf5449efec:meta-llama/llama-prompt-guard-2-22m
 
 ==================================================
 
@@ -1290,17 +1304,17 @@ Models:
  - models/gemini-3.1-flash-lite-preview
  - models/gemini-flash-lite-latest
  - models/gemini-3-flash-preview
- - models/gemini-3.6-flash
  - models/gemini-4-hydrogen
  - models/gemini-3.5-flash
+ - models/gemini-3.6-flash
  - models/gemini-flash-latest
- - models/gemini-3.7-flash
  - models/gemini-3.8-flash
  - models/gemini-nano-banana-2.1
  - models/gemini-omni-flash-preview
  - models/gemini-omni-1.1-flash
  - models/gemini-omni-1.2-flash
  - models/gemini-3.5-transcribe
+ - models/gemini-3.7-flash
  - models/gemini-4-argon
  - models/gemini-4-carbon
  - models/gemini-4-neon
@@ -1359,16 +1373,16 @@ Label: None
 Model Count: 11
 Models:
  - openai/gpt-oss-120b
- - openai/gpt-oss-20b
  - qwen/qwen3.8-27b
+ - openai/gpt-oss-20b
  - openai/gpt-oss-safeguard-20b
- - meta-llama/llama-prompt-guard-2-22m
  - allam-2-7b
+ - meta-llama/llama-prompt-guard-2-22m
  - meta-llama/llama-prompt-guard-2-86m
- - whisper-large-v3-turbo
  - whisper-large-v3
  - canopylabs/orpheus-arabic-saudi
  - canopylabs/orpheus-v1-english
+ - whisper-large-v3-turbo
 
 ==================================================
 
@@ -1386,101 +1400,102 @@ Provider: HuggingChat
 ------------------------------
 URL: https://huggingface.co/chat
 Label: None
-Model Count: 104
+Model Count: 105
 Models:
  - omni
- - thinkingmachines/Inkling-2-Mini
  - Amazon-FMR/Ergo
+ - thinkingmachines/Inkling-2-Mini
  - Qwen/Qwen3.8-27B
  - deepseek-ai/DeepSeek-V4.1-Flash-1017
- - Qwen/Qwen3.8-Flash-Next
  - moonshotai/Kimi-K3.1-Pro
- - thinkingmachines/Inkling-2-Small
- - Qwen/Qwen3.6-35B-A3B
- - LiquidAI/LFM3-1.7B
  - tencent/Hy4-flash
+ - deepseek-ai/DeepSeek-V4.1-Flash
+ - Qwen/Qwen3.8-Flash-Next
+ - google/gemma-4-31B-it
+ - Qwen/Qwen3.6-35B-A3B
+ - RadixArk/DaisyRose-27B
  - openai/gpt-oss-20b
+ - google/gemma-4-26B-A4B-it
+ - thinkingmachines/Inkling-2-Small
+ - zai-org/GLM-5.3-Flash
+ - LiquidAI/LFM3-1.7B
+ - meta-llama/Llama-3.2-3B-Instruct
  - Qwen/Qwen3.5-9B
  - meta-llama/Llama-3.1-8B-Instruct
- - deepseek-ai/DeepSeek-V4.1-Flash
- - RadixArk/DaisyRose-27B
  - inclusionAI/LingSante-3.1-air-VL
- - openai/gpt-oss-120b
- - google/gemma-4-31B-it
- - moonshotai/Kimi-K3
- - google/gemma-4-26B-A4B-it
- - Qwen/Qwen3.8-2.4T-A95B
- - zai-org/GLM-5.3-Flash
- - mistralai/Mistral-Large-4-1T-A52B
- - meta-llama/Llama-3.3-70B-Instruct
- - google/gemma-3-4b-it
- - dphn/Dolphin-Mistral-24B-Venice-Edition
- - thinkingmachines/Inkling
  - zai-org/GLM-5.3
- - XiaomiMiMo/MiMo-V2.6-Flash-MOPD
+ - openai/gpt-oss-120b
+ - moonshotai/Kimi-K3
+ - mistralai/Mistral-Large-4-1T-A52B
  - MiniMaxAI/MiniMax-M3.1-Flash
  - Qwen/Qwen3-VL-8B-Instruct
- - meta-models/Muse-Glimmer-30B
- - Qwen/Qwen3-14B
- - Qwen/Qwen3-Coder-Next
- - deepseek-ai/DeepSeek-V4-Flash
- - meta-models/Muse-Spark-Open-816B-A42B
  - tencent/Hy4
- - deepseek-ai/DeepSeek-V3.2
+ - Qwen/Qwen3.8-2.4T-A95B
+ - google/gemma-3-4b-it
+ - meta-llama/Llama-3.3-70B-Instruct
+ - dphn/Dolphin-Mistral-24B-Venice-Edition
+ - Qwen/Qwen3-Coder-Next
+ - thinkingmachines/Inkling
+ - Qwen/Qwen3-14B
+ - Qwen/Qwen3-Coder-30B-A3B-Instruct
+ - meta-models/Muse-Glimmer-30B
+ - meta-models/Muse-Spark-Open-816B-A42B
+ - deepseek-ai/DeepSeek-V4-Flash
  - zai-org/GLM-5.2
  - nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16
- - XiaomiMiMo/MiMo-V2.6-Flash-RL
  - google/gemma-3-12b-it
- - zai-org/GLM-4.7-Flash
- - Qwen/Qwen3.5-27B
  - Qwen/Qwen3.6-27B
- - deepseek-ai/DeepSeek-V4-Flash-0731
- - Qwen/Qwen3.5-397B-A17B
- - MiniMaxAI/MiniMax-M3
- - XiaomiMiMo/MiMo-V2.6-Pro-RL
- - LiquidAI/LFM2.5-24B-A2B
- - deepseek-ai/DeepSeek-V4-Pro
+ - XiaomiMiMo/MiMo-V2.6-Flash-RL
  - reflection/Beam-1.0-501B-A23B
- - microsoft/phi-4
- - google/gemma-3-27b-it
- - Qwen/Qwen3-Coder-30B-A3B-Instruct
- - openai/gpt-oss-safeguard-20b
+ - Qwen/Qwen3.5-27B
+ - deepseek-ai/DeepSeek-V4-Pro
+ - deepseek-ai/DeepSeek-V4-Flash-0731
+ - XiaomiMiMo/MiMo-V2.6-Pro-RL
+ - deepseek-ai/DeepSeek-V3.2
+ - Qwen/Qwen3.5-397B-A17B
  - Qwen/Qwen3.5-35B-A3B
- - inclusionAI/Ling-3.0-flash
+ - MiniMaxAI/MiniMax-M3
+ - ibm-granite/granite-4.2-8b
+ - XiaomiMiMo/MiMo-V2.6-Flash-MOPD
+ - LiquidAI/LFM2.5-24B-A2B
+ - microsoft/phi-4
+ - deepseek-ai/DeepSeek-V3
+ - google/gemma-3-27b-it
  - meta-llama/Llama-4-Scout-17B-16E-Instruct
- - deepseek-ai/DeepSeek-V4-Pro-0813
- - inclusionAI/Ling-3.0-flash-VL
- - Qwen/Qwen3-VL-30B-A3B-Instruct
+ - openai/gpt-oss-safeguard-20b
+ - zai-org/GLM-4.7-Flash
  - thinkingmachines/Inkling-Small
+ - inclusionAI/Ling-3.0-flash
+ - Qwen/Qwen3-Next-80B-A3B-Instruct
+ - nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16
+ - deepseek-ai/DeepSeek-V4-Pro-0813
+ - nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16
  - google/gemma-2-27b-it
+ - Sao10K/L3-8B-Lunaris-v1
  - Qwen/Qwen2.5-72B-Instruct
  - Qwen/Qwen2.5-Coder-32B-Instruct
- - deepseek-ai/DeepSeek-V3-0324
- - ByteDance-Seed/UI-TARS-1.5-7B
  - meta-llama/Llama-Guard-4-12B
  - Qwen/Qwen3-32B
  - deepseek-ai/DeepSeek-R1-0528
  - Qwen/Qwen3-235B-A22B-Instruct-2507
+ - Qwen/Qwen3-Coder-480B-A35B-Instruct
  - Qwen/Qwen3-30B-A3B-Instruct-2507
- - Qwen/Qwen3-Next-80B-A3B-Instruct
+ - Qwen/Qwen3-VL-30B-A3B-Instruct
  - zai-org/GLM-5
  - MiniMaxAI/MiniMax-M2.7
- - nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16
- - moonshotai/Kimi-K2.7-Code
- - ibm-granite/granite-4.2-8b
- - deepseek-ai/DeepSeek-V4-Flash-Vision-Exp
- - nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16
- - meta-llama/Llama-4-Maverick-17B-128E-Instruct
- - tngtech/DeepSeek-TNG-R1T2-Chimera
- - Qwen/Qwen3-Coder-480B-A35B-Instruct
  - moonshotai/Kimi-K2.6
+ - moonshotai/Kimi-K2.7-Code
+ - deepseek-ai/DeepSeek-V4-Flash-Vision-Exp
+ - inclusionAI/Ling-3.0-flash-VL
  - Gryphe/MythoMax-L2-13b
  - Undi95/ReMM-SLERP-L2-13B
- - Sao10K/L3-8B-Lunaris-v1
  - meta-llama/Llama-3.1-70B-Instruct
  - anthracite-org/magnum-v4-72b
  - Qwen/Qwen2.5-VL-72B-Instruct
+ - meta-llama/Llama-4-Maverick-17B-128E-Instruct
+ - ByteDance-Seed/UI-TARS-1.5-7B
  - Qwen/Qwen3-30B-A3B
+ - tngtech/DeepSeek-TNG-R1T2-Chimera
  - NousResearch/Hermes-4-405B
  - deepseek-ai/DeepSeek-V3.1
  - Qwen/Qwen3-VL-235B-A22B-Instruct
@@ -1499,98 +1514,99 @@ Provider: HuggingFace
 ------------------------------
 URL: https://huggingface.co
 Label: None
-Model Count: 101
+Model Count: 102
 Models:
- - thinkingmachines/Inkling-2-Mini
  - Amazon-FMR/Ergo
+ - thinkingmachines/Inkling-2-Mini
  - Qwen/Qwen3.8-27B
  - deepseek-ai/DeepSeek-V4.1-Flash-1017
  - moonshotai/Kimi-K3.1-Pro
- - thinkingmachines/Inkling-2-Small
- - LiquidAI/LFM3-1.7B
- - openai/gpt-oss-20b
- - Qwen/Qwen3.6-35B-A3B
- - meta-llama/Llama-3.2-3B-Instruct
- - meta-llama/Llama-3.1-8B-Instruct
- - Qwen/Qwen3.5-9B
  - tencent/Hy4-flash
  - deepseek-ai/DeepSeek-V4.1-Flash
- - openai/gpt-oss-120b
- - RadixArk/DaisyRose-27B
  - google/gemma-4-31B-it
- - moonshotai/Kimi-K3
- - inclusionAI/LingSante-3.1-air-VL
+ - Qwen/Qwen3.8-Flash-Next
+ - Qwen/Qwen3.6-35B-A3B
+ - RadixArk/DaisyRose-27B
  - google/gemma-4-26B-A4B-it
- - mistralai/Mistral-Large-4-1T-A52B
- - Qwen/Qwen3.8-2.4T-A95B
+ - thinkingmachines/Inkling-2-Small
+ - openai/gpt-oss-20b
  - zai-org/GLM-5.3-Flash
+ - meta-llama/Llama-3.2-3B-Instruct
+ - Qwen/Qwen3.5-9B
+ - LiquidAI/LFM3-1.7B
+ - meta-llama/Llama-3.1-8B-Instruct
+ - inclusionAI/LingSante-3.1-air-VL
+ - zai-org/GLM-5.3
+ - openai/gpt-oss-120b
+ - moonshotai/Kimi-K3
+ - mistralai/Mistral-Large-4-1T-A52B
+ - tencent/Hy4
  - MiniMaxAI/MiniMax-M3.1-Flash
  - meta-llama/Llama-3.3-70B-Instruct
- - dphn/Dolphin-Mistral-24B-Venice-Edition
- - thinkingmachines/Inkling
- - zai-org/GLM-5.3
  - google/gemma-3-4b-it
+ - dphn/Dolphin-Mistral-24B-Venice-Edition
  - Qwen/Qwen3-VL-8B-Instruct
- - meta-models/Muse-Glimmer-30B
- - XiaomiMiMo/MiMo-V2.6-Flash-MOPD
- - Qwen/Qwen3-14B
  - Qwen/Qwen3-Coder-Next
- - meta-models/Muse-Spark-Open-816B-A42B
- - deepseek-ai/DeepSeek-V3.2
+ - meta-models/Muse-Glimmer-30B
+ - Qwen/Qwen3-Coder-30B-A3B-Instruct
+ - thinkingmachines/Inkling
+ - Qwen/Qwen3-14B
+ - Qwen/Qwen3.6-27B
  - deepseek-ai/DeepSeek-V4-Flash
  - zai-org/GLM-5.2
  - nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16
+ - meta-models/Muse-Spark-Open-816B-A42B
  - XiaomiMiMo/MiMo-V2.6-Flash-RL
- - tencent/Hy4
  - google/gemma-3-12b-it
- - zai-org/GLM-4.7-Flash
- - Qwen/Qwen3.6-27B
- - deepseek-ai/DeepSeek-V4-Flash-0731
+ - reflection/Beam-1.0-501B-A23B
  - Qwen/Qwen3.5-27B
- - MiniMaxAI/MiniMax-M3
- - XiaomiMiMo/MiMo-V2.6-Pro-RL
- - LiquidAI/LFM2.5-24B-A2B
  - deepseek-ai/DeepSeek-V4-Pro
+ - deepseek-ai/DeepSeek-V4-Flash-0731
+ - XiaomiMiMo/MiMo-V2.6-Pro-RL
+ - deepseek-ai/DeepSeek-V3.2
+ - Qwen/Qwen3.5-397B-A17B
+ - MiniMaxAI/MiniMax-M3
+ - thinkingmachines/Inkling-Small
+ - ibm-granite/granite-4.2-8b
+ - XiaomiMiMo/MiMo-V2.6-Flash-MOPD
+ - LiquidAI/LFM2.5-24B-A2B
  - microsoft/phi-4
  - deepseek-ai/DeepSeek-V3
  - google/gemma-3-27b-it
- - Qwen/Qwen3-Coder-30B-A3B-Instruct
+ - meta-llama/Llama-4-Scout-17B-16E-Instruct
  - openai/gpt-oss-safeguard-20b
- - Qwen/Qwen3.5-397B-A17B
+ - zai-org/GLM-4.7-Flash
  - Qwen/Qwen3.5-35B-A3B
  - inclusionAI/Ling-3.0-flash
- - ibm-granite/granite-4.2-8b
- - reflection/Beam-1.0-501B-A23B
- - meta-llama/Llama-4-Scout-17B-16E-Instruct
+ - Qwen/Qwen3-Next-80B-A3B-Instruct
+ - nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16
+ - moonshotai/Kimi-K2.7-Code
  - deepseek-ai/DeepSeek-V4-Pro-0813
- - inclusionAI/Ling-3.0-flash-VL
- - Qwen/Qwen3-VL-30B-A3B-Instruct
+ - nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16
+ - Gryphe/MythoMax-L2-13b
  - google/gemma-2-27b-it
+ - Sao10K/L3-8B-Lunaris-v1
  - Qwen/Qwen2.5-72B-Instruct
  - Qwen/Qwen2.5-Coder-32B-Instruct
- - ByteDance-Seed/UI-TARS-1.5-7B
  - meta-llama/Llama-Guard-4-12B
  - Qwen/Qwen3-32B
  - deepseek-ai/DeepSeek-R1-0528
  - Qwen/Qwen3-235B-A22B-Instruct-2507
- - Qwen/Qwen3-Next-80B-A3B-Instruct
+ - Qwen/Qwen3-Coder-480B-A35B-Instruct
+ - Qwen/Qwen3-VL-30B-A3B-Instruct
  - zai-org/GLM-5
  - MiniMaxAI/MiniMax-M2.7
- - nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16
- - moonshotai/Kimi-K2.7-Code
- - deepseek-ai/DeepSeek-V4-Flash-Vision-Exp
- - nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16
- - meta-llama/Llama-4-Maverick-17B-128E-Instruct
- - tngtech/DeepSeek-TNG-R1T2-Chimera
- - Qwen/Qwen3-Coder-480B-A35B-Instruct
  - moonshotai/Kimi-K2.6
- - Gryphe/MythoMax-L2-13b
+ - deepseek-ai/DeepSeek-V4-Flash-Vision-Exp
+ - inclusionAI/Ling-3.0-flash-VL
  - Undi95/ReMM-SLERP-L2-13B
- - Sao10K/L3-8B-Lunaris-v1
  - meta-llama/Llama-3.1-70B-Instruct
  - anthracite-org/magnum-v4-72b
  - Qwen/Qwen2.5-VL-72B-Instruct
+ - meta-llama/Llama-4-Maverick-17B-128E-Instruct
+ - ByteDance-Seed/UI-TARS-1.5-7B
  - Qwen/Qwen3-30B-A3B
+ - tngtech/DeepSeek-TNG-R1T2-Chimera
  - NousResearch/Hermes-4-405B
  - deepseek-ai/DeepSeek-V3.1
  - Qwen/Qwen3-VL-235B-A22B-Instruct
@@ -1609,7 +1625,7 @@ Provider: HuggingFaceMedia
 ------------------------------
 URL: https://huggingface.co
 Label: HuggingFace Media
-Model Count: 303
+Model Count: 295
 Models:
  - Wan-AI/Wan2.2-TI2V-5B
  - Wan-AI/Wan2.2-TI2V-5B:fal-ai
@@ -1620,32 +1636,32 @@ Models:
  - Wan-AI/Wan2.1-T2V-1.3B:fal-ai
  - MATLOWAI/MiniMax-H3-Variable-Clock
  - MATLOWAI/MiniMax-H3-Variable-Clock:wavespeed
- - ZhengmingYu/DMAD
- - ZhengmingYu/DMAD:wavespeed
- - Jojocodex/minimax-h3-wushu-action-lora
- - Jojocodex/minimax-h3-wushu-action-lora:wavespeed
  - Asirus/TaoMate_H3_3_Step_LoRA
  - Asirus/TaoMate_H3_3_Step_LoRA:wavespeed
+ - meituan-longcat/LongCat-Video
+ - meituan-longcat/LongCat-Video:fal-ai
+ - aptech0081/h3_ref_char_replace_v1
+ - aptech0081/h3_ref_char_replace_v1:wavespeed
+ - Lightricks/LTX-Video-0.9.5
+ - Lightricks/LTX-Video-0.9.5:fal-ai
+ - Jojocodex/minimax-h3-wushu-action-lora
+ - Jojocodex/minimax-h3-wushu-action-lora:wavespeed
  - vpakarinen/asmr-whisper-audio-h3-lora
  - vpakarinen/asmr-whisper-audio-h3-lora:wavespeed
+ - genmo/mochi-1-preview
+ - genmo/mochi-1-preview:fal-ai
  - Wan-AI/Wan2.2-T2V-A14B
  - Wan-AI/Wan2.2-T2V-A14B:fal-ai
  - Wan-AI/Wan2.2-T2V-A14B:wavespeed
- - meituan-longcat/LongCat-Video
- - meituan-longcat/LongCat-Video:fal-ai
- - drbaph/MiniMax-H3-Turbo-Lora-ComfyUI
- - drbaph/MiniMax-H3-Turbo-Lora-ComfyUI:wavespeed
  - Hearmeman/minimax-h3-loras
  - Hearmeman/minimax-h3-loras:wavespeed
- - genmo/mochi-1-preview
- - genmo/mochi-1-preview:fal-ai
- - tencent/HunyuanVideo
- - tencent/HunyuanVideo:fal-ai
- - tencent/HunyuanVideo:wavespeed
+ - tencent/HunyuanVideo-1.5
+ - tencent/HunyuanVideo-1.5:fal-ai
+ - tencent/HunyuanVideo-1.5:wavespeed
  - Alissonerdx/LTX-Best-Face-ID
  - Alissonerdx/LTX-Best-Face-ID:wavespeed
- - t8star/minimax_h3_turbo_4step_10ErosMax_test4_pruned_curveproj1025_T8
- - t8star/minimax_h3_turbo_4step_10ErosMax_test4_pruned_curveproj1025_T8:wavespeed
+ - drbaph/MiniMax-H3-Turbo-Lora-ComfyUI
+ - drbaph/MiniMax-H3-Turbo-Lora-ComfyUI:wavespeed
  - Jojocodex/minimax-h3-Camera-Motion-lora
  - Jojocodex/minimax-h3-Camera-Motion-lora:wavespeed
  - Jojocodex/minimax-h3-spatial-physics-lora
@@ -1660,87 +1676,99 @@ Models:
  - vpakarinen/natural-face-speech-h3-lora:wavespeed
  - neph1/1950sScifiMinimaxH3
  - neph1/1950sScifiMinimaxH3:wavespeed
- - Iwannapose/minimax_h3_pdmd_2nfe_comfyui
- - Iwannapose/minimax_h3_pdmd_2nfe_comfyui:wavespeed
- - neonforestmist/LTX_Storybook_Anime_Style_LoRA
- - neonforestmist/LTX_Storybook_Anime_Style_LoRA:fal-ai
- - neonforestmist/LTX_Storybook_Anime_Style_LoRA:wavespeed
- - neonforestmist/Minimax_H3_Monet_Style_LoRA
- - neonforestmist/Minimax_H3_Monet_Style_LoRA:wavespeed
- - Raretutor/MiniMax-H3-Dual-Turbo-Lora-ComfyUI
- - Raretutor/MiniMax-H3-Dual-Turbo-Lora-ComfyUI:wavespeed
- - Sapiensinteticos/Smart-Glasses-POV-H3-LoRA
- - Sapiensinteticos/Smart-Glasses-POV-H3-LoRA:wavespeed
- - Sapiensinteticos/Friends-POV-H3-LoRA
- - Sapiensinteticos/Friends-POV-H3-LoRA:wavespeed
- - aptech0081/h3_ref_char_replace_v1
- - aptech0081/h3_ref_char_replace_v1:wavespeed
- - Wan-AI/Wan2.1-T2V-14B
- - Wan-AI/Wan2.1-T2V-14B:fal-ai
- - Wan-AI/Wan2.1-T2V-14B:wavespeed
- - tencent/HunyuanVideo-1.5
- - tencent/HunyuanVideo-1.5:fal-ai
- - tencent/HunyuanVideo-1.5:wavespeed
  - rehan-fal/minimax-h3-360-equirect-lora
  - rehan-fal/minimax-h3-360-equirect-lora:wavespeed
  - Iwannapose/minimax_h3_pdmd_4nfe_comfyui
  - Iwannapose/minimax_h3_pdmd_4nfe_comfyui:wavespeed
+ - Iwannapose/minimax_h3_pdmd_2nfe_comfyui
+ - Iwannapose/minimax_h3_pdmd_2nfe_comfyui:wavespeed
+ - ZhengmingYu/DMAD
+ - ZhengmingYu/DMAD:wavespeed
+ - Imagineer13/H3-Anti-Burn-LoRA
+ - Imagineer13/H3-Anti-Burn-LoRA:wavespeed
+ - neonforestmist/LTX_Storybook_Anime_Style_LoRA
+ - neonforestmist/LTX_Storybook_Anime_Style_LoRA:fal-ai
+ - neonforestmist/LTX_Storybook_Anime_Style_LoRA:wavespeed
+ - S3ckn11g0r/CROWN-H3-True-POV-Interactive
+ - S3ckn11g0r/CROWN-H3-True-POV-Interactive:wavespeed
  - ModelsLab/MiniMax-H3-Turbo-RL
  - ModelsLab/MiniMax-H3-Turbo-RL:wavespeed
+ - Sapiensinteticos/Smart-Glasses-POV-H3-LoRA
+ - Sapiensinteticos/Smart-Glasses-POV-H3-LoRA:wavespeed
+ - Sapiensinteticos/Friends-POV-H3-LoRA
+ - Sapiensinteticos/Friends-POV-H3-LoRA:wavespeed
+ - tencent/HunyuanVideo
+ - tencent/HunyuanVideo:fal-ai
+ - tencent/HunyuanVideo:wavespeed
+ - Wan-AI/Wan2.1-T2V-14B
+ - Wan-AI/Wan2.1-T2V-14B:fal-ai
+ - Wan-AI/Wan2.1-T2V-14B:wavespeed
  - obsxrver/wan2.2-t2v-scat
  - obsxrver/wan2.2-t2v-scat:wavespeed
  - black-forest-labs/FLUX.1-dev
  - black-forest-labs/FLUX.1-dev:fal-ai
  - black-forest-labs/FLUX.1-dev:wavespeed
- - Tongyi-MAI/Z-Image-Turbo
- - Tongyi-MAI/Z-Image-Turbo:fal-ai
- - Tongyi-MAI/Z-Image-Turbo:wavespeed
  - black-forest-labs/FLUX.1-schnell
  - black-forest-labs/FLUX.1-schnell:fal-ai
  - black-forest-labs/FLUX.1-schnell:wavespeed
  - krea/Krea-2-Turbo
  - krea/Krea-2-Turbo:fal-ai
  - krea/Krea-2-Turbo:wavespeed
+ - Tongyi-MAI/Z-Image-Turbo
+ - Tongyi-MAI/Z-Image-Turbo:fal-ai
+ - Tongyi-MAI/Z-Image-Turbo:wavespeed
  - WLuLi/AlphaAnything
  - WLuLi/AlphaAnything:wavespeed
  - stabilityai/stable-diffusion-xl-base-1.0
  - stabilityai/stable-diffusion-xl-base-1.0:fal-ai
- - stabilityai/stable-diffusion-3.5-large
- - stabilityai/stable-diffusion-3.5-large:replicate
+ - briaai/Fibo-2.0-dev
+ - briaai/Fibo-2.0-dev:wavespeed
+ - ideogram-ai/ideogram-4-fp8
+ - ideogram-ai/ideogram-4-fp8:fal-ai
+ - ideogram-ai/ideogram-4-fp8:wavespeed
+ - lvladikov/Krea2-Turbo-Distill-4step-LoRA
+ - lvladikov/Krea2-Turbo-Distill-4step-LoRA:fal-ai
  - azygod/Krea-2-pixelart-lora
  - azygod/Krea-2-pixelart-lora:fal-ai
  - stabilityai/stable-diffusion-3.5-medium
  - stabilityai/stable-diffusion-3.5-medium:replicate
- - ideogram-ai/ideogram-4-fp8
- - ideogram-ai/ideogram-4-fp8:fal-ai
- - ideogram-ai/ideogram-4-fp8:wavespeed
+ - stabilityai/stable-diffusion-3.5-large
+ - stabilityai/stable-diffusion-3.5-large:replicate
+ - black-forest-labs/FLUX.1-Krea-dev
+ - black-forest-labs/FLUX.1-Krea-dev:fal-ai
+ - black-forest-labs/FLUX.1-Krea-dev:wavespeed
  - Qwen/Qwen-Image
  - Qwen/Qwen-Image:fal-ai
  - Qwen/Qwen-Image:wavespeed
+ - lightx2v/Qwen-Image-Lightning
+ - lightx2v/Qwen-Image-Lightning:fal-ai
+ - lightx2v/Qwen-Image-Lightning:wavespeed
+ - tarn59/pixel_art_style_lora_z_image_turbo
+ - tarn59/pixel_art_style_lora_z_image_turbo:fal-ai
+ - tarn59/pixel_art_style_lora_z_image_turbo:wavespeed
  - Tongyi-MAI/Z-Image
- - Tongyi-MAI/Z-Image:fal-ai
  - Tongyi-MAI/Z-Image:wavespeed
- - lvladikov/Krea2-Turbo-Distill-4step-LoRA
- - lvladikov/Krea2-Turbo-Distill-4step-LoRA:fal-ai
  - ReDiverse/Krea-2-ReDiverse
  - ReDiverse/Krea-2-ReDiverse:fal-ai
+ - e-n-v-y/envy-anime-watercolor-xl-01
+ - e-n-v-y/envy-anime-watercolor-xl-01:fal-ai
  - glif/how2draw
  - glif/how2draw:fal-ai
  - glif/how2draw:wavespeed
  - ilkerzgi/krea-2-iridescent-glitter-nightscape-lora
  - ilkerzgi/krea-2-iridescent-glitter-nightscape-lora:fal-ai
- - liming518/krea2pulledout
- - liming518/krea2pulledout:fal-ai
+ - RudySen/Krea2-realism-V2
+ - RudySen/Krea2-realism-V2:fal-ai
  - gallium422/pissvids_Krea2
  - gallium422/pissvids_Krea2:fal-ai
- - briaai/Fibo-2.0-dev
- - briaai/Fibo-2.0-dev:wavespeed
+ - Sapiensinteticos/Krea-2-Big-Cities-LoRA
+ - Sapiensinteticos/Krea-2-Big-Cities-LoRA:fal-ai
+ - Limbicnation/pixel-art-lora
+ - Limbicnation/pixel-art-lora:wavespeed
  - artificialguybr/ColoringBookRedmond-V2
  - artificialguybr/ColoringBookRedmond-V2:fal-ai
  - blink7630/storyboard-sketch
  - blink7630/storyboard-sketch:fal-ai
- - e-n-v-y/envy-anime-watercolor-xl-01
- - e-n-v-y/envy-anime-watercolor-xl-01:fal-ai
  - ntc-ai/SDXL-LoRA-slider.Studio-Ghibli-style
  - ntc-ai/SDXL-LoRA-slider.Studio-Ghibli-style:fal-ai
  - Pclanglais/Mickey-1928
@@ -1751,14 +1779,11 @@ Models:
  - artificialguybr/doodle-redmond-doodle-hand-drawing-style-lora-for-sd-xl:fal-ai
  - sWizad/pokemon-trainer-sprite-pixelart
  - sWizad/pokemon-trainer-sprite-pixelart:fal-ai
- - stabilityai/stable-diffusion-3-medium-diffusers
- - stabilityai/stable-diffusion-3-medium-diffusers:hf-inference
+ - victor/MSpaint
+ - victor/MSpaint:fal-ai
  - XLabs-AI/flux-RealismLora
  - XLabs-AI/flux-RealismLora:fal-ai
  - XLabs-AI/flux-RealismLora:wavespeed
- - prithivMLmods/Canopus-Pixar-3D-Flux-LoRA
- - prithivMLmods/Canopus-Pixar-3D-Flux-LoRA:fal-ai
- - prithivMLmods/Canopus-Pixar-3D-Flux-LoRA:wavespeed
  - glif/LiDAR-Vision
  - glif/LiDAR-Vision:fal-ai
  - glif/LiDAR-Vision:wavespeed
@@ -1771,13 +1796,11 @@ Models:
  - glif/ClayDay
  - glif/ClayDay:fal-ai
  - glif/ClayDay:wavespeed
- - prithivMLmods/Canopus-LoRA-Flux-UltraRealism-2.0
- - prithivMLmods/Canopus-LoRA-Flux-UltraRealism-2.0:fal-ai
- - prithivMLmods/Canopus-LoRA-Flux-UltraRealism-2.0:wavespeed
  - glif/golden-haggadah
  - glif/golden-haggadah:fal-ai
  - glif/golden-haggadah:wavespeed
  - stabilityai/stable-diffusion-3.5-large-turbo
+ - stabilityai/stable-diffusion-3.5-large-turbo:fal-ai
  - stabilityai/stable-diffusion-3.5-large-turbo:replicate
  - Keltezaa/movie-poster-ce-sdxl-flux
  - Keltezaa/movie-poster-ce-sdxl-flux:fal-ai
@@ -1788,23 +1811,9 @@ Models:
  - remybemy5/xev-bellringer
  - remybemy5/xev-bellringer:fal-ai
  - remybemy5/xev-bellringer:wavespeed
- - black-forest-labs/FLUX.1-Krea-dev
- - black-forest-labs/FLUX.1-Krea-dev:fal-ai
- - black-forest-labs/FLUX.1-Krea-dev:wavespeed
  - gokaygokay/Flux-Krea-Realism-LoRA
  - gokaygokay/Flux-Krea-Realism-LoRA:fal-ai
  - gokaygokay/Flux-Krea-Realism-LoRA:wavespeed
- - lightx2v/Qwen-Image-Lightning
- - lightx2v/Qwen-Image-Lightning:fal-ai
- - lightx2v/Qwen-Image-Lightning:wavespeed
- - Muapi/comic-book-illustration
- - Muapi/comic-book-illustration:fal-ai
- - Muapi/comic-book-illustration:wavespeed
- - tencent/HunyuanImage-3.0
- - tencent/HunyuanImage-3.0:fal-ai
- - tarn59/pixel_art_style_lora_z_image_turbo
- - tarn59/pixel_art_style_lora_z_image_turbo:fal-ai
- - tarn59/pixel_art_style_lora_z_image_turbo:wavespeed
  - Tuan611/vn-interior-design-lora
  - Tuan611/vn-interior-design-lora:fal-ai
  - suayptalha/Z-Image-Turbo-Realism-LoRA
@@ -1812,13 +1821,21 @@ Models:
  - suayptalha/Z-Image-Turbo-Realism-LoRA:wavespeed
  - ifmylove2011/girlslike-zimage
  - ifmylove2011/girlslike-zimage:wavespeed
+ - fal/FLUX.2-dev-Turbo
+ - fal/FLUX.2-dev-Turbo:fal-ai
+ - fal/FLUX.2-dev-Turbo:wavespeed
  - Qwen/Qwen-Image-2512
  - Qwen/Qwen-Image-2512:fal-ai
  - Qwen/Qwen-Image-2512:wavespeed
  - Wuli-art/Qwen-Image-2512-Turbo-LoRA
  - Wuli-art/Qwen-Image-2512-Turbo-LoRA:wavespeed
- - Wuli-art/Qwen-Image-2512-Turbo-LoRA-2-Steps
- - Wuli-art/Qwen-Image-2512-Turbo-LoRA-2-Steps:wavespeed
+ - lightx2v/Qwen-Image-2512-Lightning
+ - lightx2v/Qwen-Image-2512-Lightning:wavespeed
+ - AIImageStudio/RadianceChromeVoluptuous_z_image_turbo_v1.0
+ - AIImageStudio/RadianceChromeVoluptuous_z_image_turbo_v1.0:fal-ai
+ - AIImageStudio/RadianceChromeVoluptuous_z_image_turbo_v1.0:wavespeed
+ - artificialguybr/Doodle-Redmond-FluxKlein9B
+ - artificialguybr/Doodle-Redmond-FluxKlein9B:wavespeed
  - Keltezaa/KLEIN_Unchained_V2
  - Keltezaa/KLEIN_Unchained_V2:wavespeed
  - alvdansen/illustration-1.0-qwen-image
@@ -1826,8 +1843,6 @@ Models:
  - alvdansen/illustration-1.0-qwen-image:wavespeed
  - Leon1000/pixel_spritesheet_4walk_small_lora_v1
  - Leon1000/pixel_spritesheet_4walk_small_lora_v1:wavespeed
- - paom/texture2albedo
- - paom/texture2albedo:wavespeed
  - ostris/ideogram_4_unconditional_lora
  - ostris/ideogram_4_unconditional_lora:fal-ai
  - krea/Krea-2-LoRA-darkbrush
@@ -1849,27 +1864,22 @@ Models:
  - ilkerzgi/krea-2-muted-film-grain-east-lora:fal-ai
  - ilkerzgi/krea-2-neon-dusk-vaporwave-anime-lora
  - ilkerzgi/krea-2-neon-dusk-vaporwave-anime-lora:fal-ai
- - RudySen/Krea2-realism-V2
- - RudySen/Krea2-realism-V2:fal-ai
- - uzumix/krea2_realisticSnapshot
- - uzumix/krea2_realisticSnapshot:fal-ai
+ - ostris/krea2_turbo_style_reference
+ - ostris/krea2_turbo_style_reference:fal-ai
  - rzgar/Wan2.2_I2V_LightX2V_2Step
  - rzgar/Wan2.2_I2V_LightX2V_2Step:wavespeed
- - Keltezaa/BB
- - Keltezaa/BB:fal-ai
- - Keltezaa/BB:wavespeed
+ - liming518/krea2pulledout
+ - liming518/krea2pulledout:fal-ai
  - VividMuse-AGI/HerRAW-krea2-lora
  - VividMuse-AGI/HerRAW-krea2-lora:fal-ai
+ - perpetual3x/Qwen-Image-2512-Lightning
+ - perpetual3x/Qwen-Image-2512-Lightning:wavespeed
  - F16/krea2-turbo-sda
  - F16/krea2-turbo-sda:fal-ai
- - Amador1989/BetterNudesKREA2
- - Amador1989/BetterNudesKREA2:fal-ai
  - AiMamis/Norafawn
  - AiMamis/Norafawn:fal-ai
  - AiMamis/Boxxy
  - AiMamis/Boxxy:fal-ai
- - zttzzt/eDMD
- - zttzzt/eDMD:wavespeed
  - SeeSee21/Ayase-Momo-Z-Image
  - SeeSee21/Ayase-Momo-Z-Image:fal-ai
  - SeeSee21/Ayase-Momo-Z-Image:wavespeed
@@ -1886,28 +1896,26 @@ Models:
  - smshahbaj/RIFA-Somov:wavespeed
  - HyyZhy/G111111
  - HyyZhy/G111111:wavespeed
- - Sapiensinteticos/Krea-2-Big-Cities-LoRA
- - Sapiensinteticos/Krea-2-Big-Cities-LoRA:fal-ai
  - Tbi-development/tbi-ukiyoe-z-image-lora
  - Tbi-development/tbi-ukiyoe-z-image-lora:wavespeed
  - lopi999/Wan2.2-I2V_General-NSFW-LoRA
  - lopi999/Wan2.2-I2V_General-NSFW-LoRA:wavespeed
- - Limbicnation/pixel-art-lora
- - Limbicnation/pixel-art-lora:wavespeed
- - ostris/krea2_turbo_style_reference
- - ostris/krea2_turbo_style_reference:fal-ai
  - lustlyai/Flux_Lustly.ai_Uncensored_nsfw_v1
  - lustlyai/Flux_Lustly.ai_Uncensored_nsfw_v1:wavespeed
- - xey/sldr_flux_nsfw_v2-studio
- - xey/sldr_flux_nsfw_v2-studio:wavespeed
  - perpetual3x/Chinese-Female-NudeShot-NSFW-LoRA-v2
  - perpetual3x/Chinese-Female-NudeShot-NSFW-LoRA-v2:wavespeed
+ - xey/sldr_flux_nsfw_v2-studio
+ - xey/sldr_flux_nsfw_v2-studio:wavespeed
+ - starsfriday/Qwen-Image-NSFW
+ - starsfriday/Qwen-Image-NSFW:wavespeed
  - Edweibin/flux-dev-nfsw
  - Edweibin/flux-dev-nfsw:wavespeed
  - RomixERR/Pornmaster_v1-Z-Images-Turbo
  - RomixERR/Pornmaster_v1-Z-Images-Turbo:wavespeed
  - thutes-gbr25/NSFW-MASTER-Z-IMAGE-TURBO
  - thutes-gbr25/NSFW-MASTER-Z-IMAGE-TURBO:wavespeed
+ - perpetual3x/TumblrAsian-NudeShot-NSFW-LoRA-v1
+ - perpetual3x/TumblrAsian-NudeShot-NSFW-LoRA-v1:wavespeed
  - perpetual3x/Eastern-European-Female-Anatomy-NSFW-LoRA-v1
  - perpetual3x/Eastern-European-Female-Anatomy-NSFW-LoRA-v1:wavespeed
  - perpetual3x/Qwen-Image-Japanese-Female-Anatomy-Realism-NSFW-LoRA-v1
@@ -1943,11 +1951,10 @@ Provider: Arena
 ------------------------------
 URL: https://arena.ai
 Label: Arena
-Model Count: 36
+Model Count: 35
 Models:
  - auto
  - Max
- - gemini-4-argon-high
  - gemini-3.8-flash-high
  - mimo-v2.6-pro
  - anonymous-0825
@@ -1955,16 +1962,16 @@ Models:
  - gpt-6-luna-max
  - qwen3.8-27b
  - claude-haiku-5.5-high
- - grok-4.6
- - inkling-medium
- - kimi-k3
- - ergo-1.0
- - gpt-6.1-terra-low
  - muse-spark-1.3-xhigh
- - muse-ember-max
+ - ergo-1.0
+ - inkling-medium
+ - deepseek-v4.1-flash-max
+ - kimi-k3
+ - grok-4.6
  - deepseek-v4.1-flash-high
  - claude-sonnet-5-5-high
- - deepseek-v4.1-flash-max
+ - muse-ember-max
+ - gpt-6.1-terra-low
  - Max
  - mai-image-2.7
  - muse-image
@@ -1977,8 +1984,8 @@ Models:
  - seedream-5.0-lite
  - krea-2-medium
  - wan2.7-image
- - flux-3-image-klein
  - krea-3-high
+ - flux-3-image-klein
  - sungod
  - ideogram-4.5
 
@@ -2031,10 +2038,39 @@ Provider: Nvidia
 ------------------------------
 URL: https://build.nvidia.com
 Label: None
-Model Count: 0
-Error: 500 Server Error: Internal Server Error for url: http://localhost:8081/api/Nvidia/models
+Model Count: 31
 Models:
- No models available
+ - nvidia/nemotron-3-ultra-550b-a55b
+ - nvidia/nemotron-3.5-super-vl-120b-a12b
+ - nvidia/nemotron-3.5-lightning-30b-a3b
+ - mistralai/mistral-large-4-1t-a52b
+ - stepfun-ai/step-5-preview
+ - moonshotai/kimi-k3.1-pro
+ - z-ai/glm-5.3-flash
+ - minimaxai/minimax-m3.1-flash
+ - poolside/laguna-xs-2.1
+ - nvidia/nemotron-3-nano-omni-30b-a3b-reasoning
+ - nvidia/nemotron-3.5-bolt-e4b
+ - nvidia/ising-calibration-1.5-31b
+ - thinkingmachines/inkling-2-small
+ - bigcode/starcoder2-15b
+ - fastino/gliner2-pii
+ - google/gemma-3-12b-it
+ - google/gemma-3-4b-it
+ - nvidia/ai-synthetic-video-detector
+ - nvidia/cosmos-reason2-8b
+ - nvidia/embed-qa-4
+ - nvidia/llama-3.1-nemoguard-8b-topic-control
+ - nvidia/llama-3.1-nemotron-safety-guard-8b-v3
+ - nvidia/llama-3.2-nemoretriever-1b-vlm-embed-v1
+ - nvidia/llama-3.2-nv-embedqa-1b-v1
+ - nvidia/nemotron-3.5-content-safety
+ - nvidia/nemotron-3.5-embed-1b
+ - nvidia/nemotron-3.5-embed-8b
+ - nvidia/nv-embedqa-mistral-7b-v2
+ - nvidia/nvclip
+ - nvidia/riva-translate-4b-instruct-v2
+ - snowflake/arctic-embed-l
 
 ==================================================
 
@@ -2042,10 +2078,71 @@ Provider: RelayRouter
 ------------------------------
 URL: https://relayrouter.org
 Label: None
-Model Count: 0
-Error: 500 Server Error: Internal Server Error for url: http://localhost:8081/api/RelayRouter/models
+Model Count: 63
 Models:
- No models available
+ - deepseek-v3.1
+ - deepseek-v3.2
+ - deepseek-v4-flash-0731
+ - deepseek-v4-pro
+ - deepseek-v4-pro-0813
+ - deepseek-v4.1-flash
+ - deepseek-v4.1-flash-1017
+ - deepseek-v4.1-flash-1017-cyber
+ - deepseek-v4.1-flash-1017-exc
+ - devstral-2-123b
+ - gemma-3-12b-it
+ - gemma-3-27b-it
+ - gemma-3-4b-it
+ - gemma-4-26b-a4b-it
+ - gemma-4-31b
+ - gemma-4-e2b
+ - glm-4.5
+ - glm-4.5-air
+ - glm-4.6
+ - glm-4.7
+ - glm-4.7-flash
+ - glm-5
+ - glm-5-turbo
+ - glm-5.1
+ - glm-5.2
+ - glm-5.3
+ - glm-5.3-flash
+ - glm-5.3-prime
+ - kimi-k2-thinking
+ - kimi-k2.5
+ - kimi-k2.6
+ - kimi-k2.7-code
+ - kimi-k3
+ - magistral-small-2509
+ - minimax-m2
+ - minimax-m2.1
+ - minimax-m2.5
+ - ministral-3-14b-instruct
+ - ministral-3-3b-instruct
+ - ministral-3-8b-instruct
+ - mistral-large
+ - mistral-large-3
+ - nvidia-nemotron-3-nano-30b-a3b
+ - nvidia-nemotron-3-super-120b
+ - nvidia-nemotron-nano-12b-v2
+ - nvidia-nemotron-nano-9b-v2
+ - openai-gpt-oss-120b
+ - openai-gpt-oss-20b
+ - openai-gpt-oss-safeguard-120b
+ - openai-gpt-oss-safeguard-20b
+ - qwen-3-8-27b
+ - qwen3-235b-a22b-2507
+ - qwen3-32b
+ - qwen3-6-35b-a3b
+ - qwen3-coder
+ - qwen3-coder-30b-a3b-instruct
+ - qwen3-coder-next
+ - qwen3-next-80b-a3b-instruct
+ - qwen3-vl-235b-a22b-instruct
+ - qwen3.5-397b-a17b
+ - qwen3.6-27b
+ - qwen3.7-flash
+ - qwen3.8-flash
 
 ==================================================
 
@@ -2053,7 +2150,7 @@ Provider: KiloCode
 ------------------------------
 URL: https://kilo.ai
 Label: None
-Model Count: 461
+Model Count: 465
 Models:
  - kilo-auto/efficient
  - kilo-auto/free
@@ -2061,6 +2158,8 @@ Models:
  - openai/gpt-6.2-sol
  - deepseek/deepseek-v4.1-flash-1017
  - z-ai/glm-5.3-flash
+ - recursive/flint-v1.1:free
+ - z-ai/glm-5.4
  - amazon/ergo-1.0
  - scaledown/toolcall:free
  - ~google/gemini-hydrogen-latest
@@ -2082,7 +2181,6 @@ Models:
  - openai/gpt-6.2-sol-pro
  - tencent/hy4-flash
  - qwen/qwen4-max
- - inclusionai/ling-3.2-flash
  - google/gemini-4-hydrogen
  - baidu/ernie-5.5-flash-preview:free
  - baidu/ernie-light-dt-1.0-intl
@@ -2100,11 +2198,12 @@ Models:
  - motif-technologies/motif-3
  - z-ai/glm-5.3-flashx-legal
  - particle-ai/particle-1
+ - particle-ai/particle-1:free
  - openai/gpt-6.1-terra-pro
  - openai/gpt-6.1-terra
  - moonshotai/kimi-k3.1-pro
- - recursive/flint-v1.0:free
  - minimax/minimax-m3.1-flash
+ - deepseek/deepseek-v4.1-flash-1017:tee
  - elorian/glimpse
  - reflection/beam-1.0-501b-a23b
  - prism-ml/ternary-bonsai-2-9b
@@ -2116,7 +2215,6 @@ Models:
  - scaledown/summarize
  - scaledown/extract
  - meta/muse-wonder
- - stepfun/step-5-preview
  - anthropic/claude-haiku-5.5
  - google/gemini-nano-banana-2.1
  - mistralai/mistral-large-4-0
@@ -2130,7 +2228,6 @@ Models:
  - qwen/qwen3.8-max-prime
  - aion-labs/aion-3.5-mini
  - aion-labs/aion-3.5
- - upstage/solar-mini4
  - cohere/command-a-plus
  - openai/gpt-6-luna-pro
  - openai/gpt-6-luna
@@ -2145,6 +2242,7 @@ Models:
  - z-ai/glm-5.3-flashx
  - ~deepseek/deepseek-pro-latest
  - ~deepseek/deepseek-flash-latest
+ - ~deepseek/deepseek-flash-latest:tee
  - inference-net/schematron-v2-turbo
  - inference-net/schematron-v2-small
  - ~openai/gpt-astra-latest
@@ -2165,7 +2263,9 @@ Models:
  - ibm-granite/granite-4.2-8b
  - tencent/hy4-preview
  - ~z-ai/glm-flash-latest
+ - ~z-ai/glm-flash-latest:tee
  - qwen/qwen3.8-flash
+ - z-ai/glm-5.3-flash:tee
  - meta/muse-spark-1.2-contributor
  - deepseek/deepseek-v4-flash-vision-exp
  - tencent/hy-mt2-1.8b
@@ -2331,7 +2431,6 @@ Models:
  - deepseek/deepseek-v3.1-terminus
  - qwen/qwen3-coder-flash
  - qwen/qwen3-next-80b-a3b-instruct
- - moonshotai/kimi-k2-0905
  - nousresearch/hermes-4-405b
  - deepseek/deepseek-chat-v3.1
  - z-ai/glm-4.5v
@@ -2427,12 +2526,13 @@ Models:
  - openrouter/fusion
  - openrouter/pareto-code
  - openrouter/free
+ - recursive/flint-v1.1
+ - subquadratic/subq-savant-1.4
  - reflection/beam-contributor
  - scaledown/toolcall
  - google/gemini-4-neon-fast
  - openai/gpt-6.2-astra-fast
  - openai/gpt-6.2-sol-fast
- - recursive/flint-v1.0
  - paperinstruments/ultramarine-1-flash
  - deepseek/deepseek-v4.1-flash-1017-ultrafast
  - humansand/ampersand-v0.1
@@ -2450,6 +2550,7 @@ Models:
  - openai/gpt-6.1-sol-fast
  - openai/gpt-6-luna-fast
  - openai/gpt-6-sol-fast
+ - stepfun/step-5-preview
  - quiverai/arrow-2
  - quiverai/arrow-2-telos
  - inclusionai/ling-3.0-flash-sante
@@ -2533,33 +2634,34 @@ Provider: Ollama
 ------------------------------
 URL: https://ollama.com
 Label: Ollama 🦙
-Model Count: 25
+Model Count: 26
 Models:
- - nemotron-3-super
- - beam
- - inkling-2-small
- - muse-spark-open
- - kimi-k2.7-code
- - mimo-v2.6-flash
- - deepseek-v4-pro:0813
- - clef:27b
  - kimi-k3
+ - glm-5.3
+ - kimi-k2.7-code
+ - minimax-m3
+ - muse-spark-open
+ - deepseek-v4.1-flash
+ - glm-5.2
+ - glm-5.4
+ - deepseek-v4.1-flash:1017
+ - minimax-m3.1-flash
+ - mistral-large-4
+ - kimi-k2.6
+ - inkling-2-small
+ - gemma4:31b
+ - glm-5.3-flash
+ - deepseek-v4-pro:0813
+ - gpt-oss:120b
+ - beam
  - mimo-v2.6-pro
  - kimi-k3.1-pro
- - gemma4:31b
- - kimi-k2.6
- - deepseek-v4.1-flash:1017
- - mistral-large-4
- - glm-5.3
+ - mimo-v2.6-flash
  - hy4
- - nemotron-3-ultra
- - glm-5.2
- - glm-5.3-flash
- - gpt-oss:120b
- - minimax-m3
- - minimax-m3.1-flash
- - deepseek-v4.1-flash
+ - nemotron-3-super
+ - clef:27b
  - gpt-oss:20b
+ - nemotron-3-ultra
 
 ==================================================
 
@@ -2603,10 +2705,21 @@ Provider: OpenRouterFree
 ------------------------------
 URL: https://openrouter.ai
 Label: OpenRouter (free)
-Model Count: 0
-Error: 500 Server Error: Internal Server Error for url: http://localhost:8081/api/OpenRouterFree/models
+Model Count: 13
 Models:
- No models available
+ - openrouter/free
+ - baidu/ernie-5.5-flash-preview:free
+ - nvidia/nemotron-3-ultra-550b-a55b:free
+ - nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free
+ - nvidia/nemotron-3.5-lightning:free
+ - liquid/lfm-3-1.7b:free
+ - nvidia/nemotron-3.5-super-vl:free
+ - ~recursive/flint-latest:free
+ - recursive/flint-v1.1:free
+ - scaledown/toolcall:free
+ - particle-ai/particle-1:free
+ - google/gemma-4-26b-a4b-it:free
+ - google/gemma-4-31b-it:free
 
 ==================================================
 
@@ -2704,10 +2817,10 @@ Model Count: 11
 Models:
  - auto
  - community/YoannDev90/vercel-nemotron-3.5-lightning:free
- - community/Davizigjojo/FreeLLMAPI
- - stealth/glyph-cluster
- - vllm-sr/d3
  - community/Saauf/mistral-large-4
+ - stealth/glyph-cluster
+ - community/Davizigjojo/FreeLLMAPI
+ - vllm-sr/d3
  - community/pegalink/jimmy
  - qwen/qwen3guard-gen-8b
  - respan/span-01-lite
@@ -2720,7 +2833,7 @@ Provider: PollinationsAudio
 ------------------------------
 URL: None
 Label: PollinationsAudio
-Model Count: 48
+Model Count: 44
 Models:
  - openai/tts-1
  - openai/whisper-large-v3-turbo
@@ -2765,10 +2878,6 @@ Models:
  - elevenlabs/eleven-v3
  - community/sharktide/tts-1-hd:azure
  - community/sharktide/tts-1:azure
- - community/Catniti/whisper-large-v3-turbo
- - community/Catniti/whisper-large-v3
- - community/Saauf/whisper-large-v3-turbo
- - community/Saauf/whisper-large-v3
  - community/Catniti/fish-audio-s2.1-pro
 
 ==================================================
@@ -2788,7 +2897,7 @@ Provider: Puter
 ------------------------------
 URL: https://docs.puter.com/playground
 Label: Puter.js
-Model Count: 956
+Model Count: 950
 Models:
  - alibaba:ZHIPU/GLM-5.2
  - alibaba:deepseek/deepseek-v4-flash-0731
@@ -2868,21 +2977,6 @@ Models:
  - anthropic:anthropic/claude-sonnet-4-6
  - anthropic:anthropic/claude-sonnet-5
  - anthropic:anthropic/claude-sonnet-5-5
- - azure:openai/gpt-4o
- - azure:openai/gpt-5
- - azure:openai/gpt-5-mini
- - azure:openai/gpt-5-nano
- - azure:openai/gpt-5.1
- - azure:openai/gpt-5.2
- - azure:openai/gpt-5.3-codex
- - azure:openai/gpt-5.4
- - azure:openai/gpt-5.4-mini
- - azure:openai/gpt-5.4-nano
- - azure:x-ai/grok-4-1-fast-non-reasoning
- - azure:x-ai/grok-4-1-fast-reasoning
- - azure:x-ai/grok-4-20-non-reasoning
- - azure:x-ai/grok-4-20-reasoning
- - azure:x-ai/grok-4.3
  - byteplus:byteplus/deepseek-v4-1-flash-260910
  - byteplus:byteplus/deepseek-v4-1-flash-261017
  - byteplus:byteplus/deepseek-v4-1-flash-economy-261017
@@ -2972,7 +3066,6 @@ Models:
  - infron:deepseek/deepseek-v4-flash-0731
  - infron:deepseek/deepseek-v4-flash-0731:flex
  - infron:deepseek/deepseek-v4-flash-vision-exp
- - infron:deepseek/deepseek-v4-flash:flex
  - infron:deepseek/deepseek-v4-pro
  - infron:deepseek/deepseek-v4-pro-0813
  - infron:deepseek/deepseek-v4-pro-0813:flex
@@ -3044,7 +3137,6 @@ Models:
  - infron:inclusionai/ling-3.1-flash
  - infron:inference-net/schematron-v2-small
  - infron:inference-net/schematron-v2-turbo
- - infron:interfaze/interfaze-beta
  - infron:liquid/lfm-2.5-24b-a2b
  - infron:liquid/lfm3-1.7b
  - infron:liquid/lfm3-vl-2b
@@ -3321,11 +3413,16 @@ Models:
  - openai:openai/chat-latest
  - openai:openai/gpt-4.1
  - openai:openai/gpt-4.1-mini
+ - openai:openai/gpt-4o
  - openai:openai/gpt-4o-2024-11-20
  - openai:openai/gpt-4o-mini
+ - openai:openai/gpt-5.1
  - openai:openai/gpt-5.2
  - openai:openai/gpt-5.2-pro
+ - openai:openai/gpt-5.3-codex
  - openai:openai/gpt-5.4
+ - openai:openai/gpt-5.4-mini
+ - openai:openai/gpt-5.4-nano
  - openai:openai/gpt-5.4-pro
  - openai:openai/gpt-5.5
  - openai:openai/gpt-5.5-pro
@@ -3394,6 +3491,7 @@ Models:
  - openrouter:deepseek/deepseek-v4-pro-0813
  - openrouter:deepseek/deepseek-v4.1-flash
  - openrouter:deepseek/deepseek-v4.1-flash-1017
+ - openrouter:deepseek/deepseek-v4.1-flash-1017:tee
  - openrouter:elorian/glimpse
  - openrouter:fireworks/ember-1
  - openrouter:google/gemini-2.5-flash-image
@@ -3437,7 +3535,6 @@ Models:
  - openrouter:inclusionai/ling-3.0-flash-vl
  - openrouter:inclusionai/ling-3.1-flash
  - openrouter:inclusionai/ling-3.2-air
- - openrouter:inclusionai/ling-3.2-flash
  - openrouter:inclusionai/lingsante-3.1-air-vl
  - openrouter:inference-net/schematron-v2-small
  - openrouter:inference-net/schematron-v2-turbo
@@ -3520,7 +3617,6 @@ Models:
  - openrouter:openai/gpt-5.1-codex-max
  - openrouter:openai/gpt-5.1-codex-mini
  - openrouter:openai/gpt-5.2
- - openrouter:openai/gpt-5.2-chat
  - openrouter:openai/gpt-5.2-codex
  - openrouter:openai/gpt-5.2-pro
  - openrouter:openai/gpt-5.3-codex
@@ -3562,6 +3658,7 @@ Models:
  - openrouter:openrouter/fusion
  - openrouter:openrouter/pareto-code
  - openrouter:particle-ai/particle-1
+ - openrouter:particle-ai/particle-1:free
  - openrouter:perceptron/perceptron-mk1
  - openrouter:perceptron/perceptron-mk1.5
  - openrouter:perplexity/sonar
@@ -3611,7 +3708,7 @@ Models:
  - openrouter:qwen/qwen3.8-omni-flash
  - openrouter:qwen/qwen4-max
  - openrouter:radixark/daisyrose-27b
- - openrouter:recursive/flint-v1.0:free
+ - openrouter:recursive/flint-v1.1:free
  - openrouter:reflection/beam-1.0-501b-a23b
  - openrouter:rekaai/reka-edge
  - openrouter:rekaai/reka-flash-3
@@ -3628,7 +3725,6 @@ Models:
  - openrouter:scaledown/toolcall:free
  - openrouter:stepfun/step-3.7-flash
  - openrouter:stepfun/step-5
- - openrouter:stepfun/step-5-preview
  - openrouter:tencent/hy-mt2-1.8b
  - openrouter:tencent/hy-mt2-30b-a3b
  - openrouter:tencent/hy-mt2-7b
@@ -3671,15 +3767,18 @@ Models:
  - openrouter:z-ai/glm-5.2
  - openrouter:z-ai/glm-5.3
  - openrouter:z-ai/glm-5.3-flash
+ - openrouter:z-ai/glm-5.3-flash:tee
  - openrouter:z-ai/glm-5.3-flashx
  - openrouter:z-ai/glm-5.3-flashx-legal
  - openrouter:z-ai/glm-5.3-prime
+ - openrouter:z-ai/glm-5.4
  - openrouter:z-ai/glm-5v-turbo
  - openrouter:~anthropic/claude-fable-latest
  - openrouter:~anthropic/claude-haiku-latest
  - openrouter:~anthropic/claude-opus-latest
  - openrouter:~anthropic/claude-sonnet-latest
  - openrouter:~deepseek/deepseek-flash-latest
+ - openrouter:~deepseek/deepseek-flash-latest:tee
  - openrouter:~deepseek/deepseek-pro-latest
  - openrouter:~deepseek/deepseek-v4-flash-latest
  - openrouter:~google/gemini-carbon-latest
@@ -3694,9 +3793,11 @@ Models:
  - openrouter:~openai/gpt-mini-latest
  - openrouter:~openai/gpt-sol-latest
  - openrouter:~openai/gpt-terra-latest
+ - openrouter:~recursive/flint-latest:free
  - openrouter:~unbiased/pareto-latest
  - openrouter:~x-ai/grok-latest
  - openrouter:~z-ai/glm-flash-latest
+ - openrouter:~z-ai/glm-flash-latest:tee
  - openrouter:~z-ai/glm-latest
  - togetherai:MiniMaxAI/MiniMax-M3.1-Flash
  - togetherai:Prism-ML/Ternary-Bonsai-27B
@@ -3720,6 +3821,7 @@ Models:
  - togetherai:openai/gpt-oss-120b
  - togetherai:reflection/Beam-1.0-501B-A23B
  - togetherai:ricursive-ai/Ripple-65B-Preview
+ - togetherai:stepfun-ai/Step-5
  - togetherai:tencent/Hy4
  - togetherai:thinkingmachines/Inkling
  - togetherai:thinkingmachines/Inkling-2-Small
@@ -3730,6 +3832,7 @@ Models:
  - x-ai:x-ai/grok-4-20-non-reasoning
  - x-ai:x-ai/grok-4-20-reasoning
  - x-ai:x-ai/grok-4.20-multi-agent-0309
+ - x-ai:x-ai/grok-4.3
  - x-ai:x-ai/grok-4.5
  - x-ai:x-ai/grok-4.6
  - x-ai:x-ai/grok-4.7
