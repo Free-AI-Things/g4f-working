@@ -1,1 +1,1 @@
-Yes
+mcp__system_check__health_check()
