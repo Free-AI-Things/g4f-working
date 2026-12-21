@@ -132,6 +132,9 @@ def main(argv: Optional[List[str]] = None) -> None:
     )
     cfg = Config.from_args(args)
     asyncio.run(run(cfg))
+    sys.stdout.flush()
+    sys.stderr.flush()
+    os._exit(0)   # skip the broken native teardown; results are already on disk
 
 
 # ---------------------------------------------------------------------------
