@@ -11,12 +11,12 @@ jobs:
 
     steps:
     - name: Checkout repository
-      uses: actions/checkout@v4
+      uses: actions/checkout@v5
       with:
         token: ${{ secrets.PERSONAL_ACCESS_TOKEN }}
 
     - name: Set up Python
-      uses: actions/setup-python@v4
+      uses: actions/setup-python@v5
       with:
         python-version: "3.12"
         cache: 'pip'
@@ -46,32 +46,63 @@ jobs:
         # Remove old directories from filesystem only
         rm -rf provider/ working/ output/ || true
 
-    - name: Run provider testing with embedded API
-      run: python provider_tester.py
-      # The tester finishes and writes all result files, then the Python
-      # process can die during interpreter shutdown (native JS engine
-      # teardown in the embedded server's daemon thread segfaults ->
-      # exit 139). Continue so the results still get committed.
-      # Combine with the g4f_tester/runner.py os._exit(0) fix, which
-      # removes the segfault itself.
-      continue-on-error: true
-
-    - name: Clean git and commit new results
-      if: always()
+    # ONE combined step: run the tester, then commit+push the results.
+    # This is deliberate. On GitHub-hosted runners a shutdown signal
+    # arriving BETWEEN steps skips every later step - even ones guarded
+    # by if: always() - and marks the job failed. That is exactly what
+    # killed runs #806-#808: the test step went green, then the separate
+    # commit step (if: always()) was skipped and the job went red.
+    # Work done inside the live step always reaches the server, so the
+    # commit now happens in the same step, right after the test ends.
+    - name: Run provider testing, then commit and push results
+      timeout-minutes: 80
       run: |
+        # 1) Run the pipeline in a wrapper that records the exit code to
+        #    a sentinel file. Polling the file (not kill -0, which stays
+        #    true on a zombie) means a finished tester is noticed at once,
+        #    and a hung tester can never block the commit below.
+        rm -f /tmp/tester_rc
+        ( python provider_tester.py; echo $? > /tmp/tester_rc ) &
+        TESTER_PID=$!
+
+        # 2) Wait up to 70 minutes (420 x 10s) for it to finish.
+        for _ in $(seq 1 420); do
+          [ -f /tmp/tester_rc ] && break
+          kill -0 $TESTER_PID 2>/dev/null || break
+          sleep 10
+        done
+
+        # 3) Still alive after 70 min -> kill it and commit whatever
+        #    results are already on disk.
+        if [ ! -f /tmp/tester_rc ]; then
+          echo "Tester still running after 70 min - killing it, committing partial results"
+          kill -9 $TESTER_PID 2>/dev/null || true
+          TESTER_RC=137
+        else
+          TESTER_RC=$(cat /tmp/tester_rc)
+        fi
+        echo "Tester exit code: $TESTER_RC"
+
+        # 4) Commit and push the results (same step as the test, so a
+        #    runner shutdown between steps cannot skip this part).
         git config --local user.email "${{ github.actor }}@users.noreply.github.com"
         git config --local user.name "${{ github.actor }}"
 
-        # Remove old tracked files from git index
         for dir in provider working output; do
           git rm -r --ignore-unmatch "$dir" 2>/dev/null || true
         done
 
-        # Add new files and commit
+        PUSH_RC=0
         if [ -n "$(git status --porcelain)" ]; then
           git add .
           git commit -m "Daily provider test results - $(date '+%Y-%m-%d')"
-          git push
+          git push || PUSH_RC=$?
         else
           echo "No changes to commit"
         fi
+        echo "Commit/push exit code: $PUSH_RC"
+
+        # Green only if BOTH the tester and the push succeeded. If the
+        # tester failed, its partial results are still committed above,
+        # and the red job tells you to look at the log.
+        [ "$TESTER_RC" -eq 0 ] && [ "$PUSH_RC" -eq 0 ]
