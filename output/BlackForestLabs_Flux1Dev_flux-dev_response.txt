@@ -1,1 +1,0 @@
-[![Hello, are you working? Reply with 'Yes' if you can respond.](https://black-forest-labs-flux-1-dev.hf.space/gradio_api/file=/tmp/gradio/b8866e25d987508da8379fbdbea065780ff0b5cc2c37703c844865f1d02121e2/image.webp)](https://black-forest-labs-flux-1-dev.hf.space/gradio_api/file=/tmp/gradio/b8866e25d987508da8379fbdbea065780ff0b5cc2c37703c844865f1d02121e2/image.webp)
