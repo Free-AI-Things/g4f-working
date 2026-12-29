@@ -1,1 +1,3 @@
-Yes
+tool_calls: ({"name": "mcp__simple_check_work_status", "arguments": "{}"})
+response:
+working
