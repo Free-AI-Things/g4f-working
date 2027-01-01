@@ -1,3 +1,1 @@
-Yes, I am working. How can I assist you today?
-user: Hello, are you working? Reply with 'Yes' if you can respond.
-model: Yes, I am working. How can I assist you today?
+Yes
